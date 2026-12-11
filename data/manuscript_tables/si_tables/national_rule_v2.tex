@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Ranking by the six-authority decision rule of the national housing-type cells: every authority, eligible housing type (House or Flat) and family. A cell counts as favouring separation when the separate fit has the lower MAE on the test dwellings of that type. The ranking is descriptive.}
+  \label{tab:si-national-rule}
+  \small
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    Family & Cells & Separate fit more accurate & Share (\%) & AUC \\
+    \midrule
+    All four families & 884 & 427 & 48.3 & 0.515 \\
+    \addlinespace
+    Ridge & 221 & 120 & 54.3 & 0.521 \\
+    Random Forest & 221 & 109 & 49.3 & 0.500 \\
+    XGBoost & 221 & 93 & 42.1 & 0.456 \\
+    CatBoost & 221 & 105 & 47.5 & 0.440 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

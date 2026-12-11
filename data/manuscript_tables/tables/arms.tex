@@ -1,0 +1,12 @@
+\begin{tabular}{@{}p{0.07\textwidth}p{0.33\textwidth}p{0.15\textwidth}p{0.18\textwidth}p{0.19\textwidth}@{}}
+  \toprule
+  Arm & Fitting rows and weights & Development rows & Role & Schemes \\
+  \midrule
+  $G$ & all fitting rows, weight 1 & all development rows & global model, shared by all schemes & all \\
+  $P_0$ & fitting rows in $s$ only & development rows in $s$ & segment model & all \\
+  $P_w$ & all fitting rows; weight 1 in $s$ and $w$ elsewhere & development rows in $s$ & partial pooling & T: $w \in \{0.1, 0.25, 0.5, 1\}$; A: $w \in \{0.25, 1\}$; TA, F: $w = 1$ \\
+  $N$ & a building-group subset of all fitting rows with as many rows as $s$ has & development rows in $s$ & equal quantity at the stock's composition & all \\
+  $B$ & all fitting rows, weighted inversely to the fitting rows of their segment (rows outside modelled segments forming one segment), normalised to mean 1 & all development rows & loss share & T, A \\
+  $E$ & fitting rows in $s$ only, with preprocessing fitted on all fitting rows & development rows in $s$ & encoding (one-hot families only) & T \\
+  \bottomrule
+\end{tabular}

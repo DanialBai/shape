@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Distribution over authorities of the per-authority difference in listed homes with a later SAP below 55 (CatBoost, 10\% capacity), for the primary authorities with at least 200 test dwellings. Q1 and Q3 are the lower and upper quartiles. The next three columns count the authorities whose difference is positive, zero or negative, and the last two those whose own 95\% interval lies wholly above or below zero.}
+  \label{tab:si-national-authorities}
+  \footnotesize
+  \setlength{\tabcolsep}{3.5pt}
+  \begin{tabular}{@{}lrrrrrrrrrrr@{}}
+    \toprule
+    & & \multicolumn{5}{c}{Difference in listed homes} & \multicolumn{3}{c}{Difference} & \multicolumn{2}{c}{Interval wholly} \\
+    \cmidrule(lr){3-7} \cmidrule(lr){8-10} \cmidrule(l){11-12}
+    Comparison & Auth. & Q1 & Median & Q3 & Min. & Max. & $>0$ & $=0$ & $<0$ & $>0$ & $<0$ \\
+    \midrule
+    N1: Local model $-$ earlier rating & 307 & $-1$ & ${+}1$ & ${+}4$ & $-17$ & ${+}37$ & 173 & 36 & 98 & 24 & 3 \\
+    N2: Type weights $-$ local model & 158 & $-1$ & $0$ & ${+}1$ & $-6$ & ${+}5$ & 54 & 41 & 63 & 0 & 1 \\
+    N3: Shared model $-$ local model & 181 & $0$ & ${+}2$ & ${+}3$ & $-5$ & ${+}12$ & 122 & 25 & 34 & 9 & 0 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

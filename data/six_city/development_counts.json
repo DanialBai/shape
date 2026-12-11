@@ -1,0 +1,22 @@
+{
+  "cities": {
+    "E06000023_Bristol": {
+      "rows": 87902
+    },
+    "E08000003_Manchester": {
+      "rows": 87902
+    },
+    "E08000012_Liverpool": {
+      "rows": 87902
+    },
+    "E08000025_Birmingham": {
+      "rows": 87902
+    },
+    "E08000029_Solihull": {
+      "rows": 27733
+    },
+    "E09000033_Westminster": {
+      "rows": 87902
+    }
+  }
+}

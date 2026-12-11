@@ -1,0 +1,69 @@
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lllrrrrrr@{}}
+\caption{Development-stage decomposition, pooled over the out-of-fold predictions of the six development pools, beside the confirmation net differences, in rating points. Development estimates condition on the fold models and carry no interval.}\label{tab:si-development}\\
+\toprule
+& & & \multicolumn{4}{c}{Development, six cities} & \multicolumn{2}{c}{Confirmation net} \\
+\cmidrule(lr){4-7} \cmidrule(l){8-9}
+Target & Scheme & Family & Net & Tuning & Quantity & Specialisation & Five cities & Westminster \\
+\midrule
+\endfirsthead
+\multicolumn{9}{@{}l}{Table \thetable{} (continued)}\\
+\toprule
+& & & \multicolumn{4}{c}{Development, six cities} & \multicolumn{2}{c}{Confirmation net} \\
+\cmidrule(lr){4-7} \cmidrule(l){8-9}
+Target & Scheme & Family & Net & Tuning & Quantity & Specialisation & Five cities & Westminster \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+SAP & T & Ridge & $-0.110$ & $-0.002$ & ${+}0.063$ & $-0.171$ & $-0.120$ & $-0.071$ \\
+SAP & T & Random Forest & ${+}0.021$ & $-0.001$ & ${+}0.195$ & $-0.173$ & $-0.002$ & ${+}0.020$ \\
+SAP & T & XGBoost & ${+}0.017$ & ${+}0.011$ & ${+}0.141$ & $-0.135$ & ${+}0.018$ & ${+}0.003$ \\
+SAP & T & CatBoost & ${+}0.035$ & ${+}0.011$ & ${+}0.164$ & $-0.139$ & ${+}0.026$ & ${+}0.046$ \\
+SAP & T & LightGBM & ${+}0.058$ & ${+}0.012$ & ${+}0.172$ & $-0.126$ & ${+}0.025$ & ${+}0.045$ \\
+\addlinespace
+SAP & A & Ridge & $-0.253$ & ${+}0.008$ & ${+}0.113$ & $-0.374$ & $-0.276$ & $-0.181$ \\
+SAP & A & Random Forest & ${+}0.037$ & ${+}0.000$ & ${+}0.410$ & $-0.374$ & ${+}0.046$ & ${+}0.005$ \\
+SAP & A & XGBoost & ${+}0.051$ & ${+}0.023$ & ${+}0.291$ & $-0.263$ & ${+}0.038$ & ${+}0.038$ \\
+SAP & A & CatBoost & ${+}0.068$ & ${+}0.026$ & ${+}0.294$ & $-0.252$ & ${+}0.071$ & ${+}0.052$ \\
+SAP & A & LightGBM & ${+}0.105$ & ${+}0.016$ & ${+}0.356$ & $-0.267$ & ${+}0.086$ & ${+}0.054$ \\
+\addlinespace
+SAP & TA & Ridge & $-0.319$ & ${+}0.008$ & ${+}0.220$ & $-0.547$ & $-0.343$ & $-0.226$ \\
+SAP & TA & Random Forest & ${+}0.032$ & $-0.002$ & ${+}0.543$ & $-0.508$ & ${+}0.038$ & ${+}0.010$ \\
+SAP & TA & XGBoost & ${+}0.070$ & ${+}0.037$ & ${+}0.411$ & $-0.377$ & ${+}0.040$ & ${+}0.046$ \\
+SAP & TA & CatBoost & ${+}0.090$ & ${+}0.035$ & ${+}0.423$ & $-0.367$ & ${+}0.080$ & ${+}0.061$ \\
+SAP & TA & LightGBM & ${+}0.159$ & ${+}0.018$ & ${+}0.526$ & $-0.386$ & ${+}0.110$ & ${+}0.084$ \\
+\addlinespace
+SAP & F & Ridge & $-0.063$ & $-0.000$ & ${+}0.085$ & $-0.148$ & $-0.042$ & $-0.022$ \\
+SAP & F & Random Forest & ${+}0.003$ & ${+}0.001$ & ${+}0.110$ & $-0.108$ & ${+}0.015$ & ${+}0.013$ \\
+SAP & F & XGBoost & $-0.010$ & ${+}0.012$ & ${+}0.095$ & $-0.117$ & ${+}0.004$ & $-0.008$ \\
+SAP & F & CatBoost & $-0.025$ & ${+}0.013$ & ${+}0.074$ & $-0.112$ & $-0.004$ & $-0.009$ \\
+SAP & F & LightGBM & ${+}0.002$ & ${+}0.014$ & ${+}0.113$ & $-0.124$ & ${+}0.013$ & ${+}0.005$ \\
+\addlinespace
+EI & T & Ridge & $-0.106$ & ${+}0.001$ & ${+}0.071$ & $-0.178$ & $-0.117$ & $-0.076$ \\
+EI & T & Random Forest & ${+}0.002$ & ${+}0.002$ & ${+}0.256$ & $-0.256$ & $-0.012$ & ${+}0.029$ \\
+EI & T & XGBoost & ${+}0.023$ & ${+}0.006$ & ${+}0.183$ & $-0.165$ & $-0.013$ & ${+}0.051$ \\
+EI & T & CatBoost & ${+}0.028$ & ${+}0.008$ & ${+}0.178$ & $-0.158$ & ${+}0.028$ & ${+}0.032$ \\
+EI & T & LightGBM & ${+}0.045$ & ${+}0.002$ & ${+}0.208$ & $-0.165$ & ${+}0.057$ & ${+}0.065$ \\
+\addlinespace
+EI & A & Ridge & $-0.202$ & $-0.003$ & ${+}0.156$ & $-0.355$ & $-0.215$ & $-0.190$ \\
+EI & A & Random Forest & ${+}0.061$ & ${+}0.003$ & ${+}0.539$ & $-0.481$ & ${+}0.058$ & ${+}0.000$ \\
+EI & A & XGBoost & ${+}0.073$ & ${+}0.022$ & ${+}0.367$ & $-0.316$ & ${+}0.035$ & ${+}0.017$ \\
+EI & A & CatBoost & ${+}0.082$ & ${+}0.024$ & ${+}0.356$ & $-0.299$ & ${+}0.066$ & ${+}0.045$ \\
+EI & A & LightGBM & ${+}0.130$ & ${+}0.005$ & ${+}0.454$ & $-0.329$ & ${+}0.120$ & ${+}0.119$ \\
+\addlinespace
+EI & TA & Ridge & $-0.267$ & $-0.003$ & ${+}0.243$ & $-0.507$ & $-0.294$ & $-0.245$ \\
+EI & TA & Random Forest & ${+}0.059$ & ${+}0.000$ & ${+}0.740$ & $-0.680$ & ${+}0.036$ & $-0.039$ \\
+EI & TA & XGBoost & ${+}0.085$ & ${+}0.031$ & ${+}0.526$ & $-0.472$ & ${+}0.014$ & ${+}0.041$ \\
+EI & TA & CatBoost & ${+}0.093$ & ${+}0.033$ & ${+}0.545$ & $-0.485$ & ${+}0.053$ & ${+}0.029$ \\
+EI & TA & LightGBM & ${+}0.190$ & ${+}0.006$ & ${+}0.673$ & $-0.489$ & ${+}0.147$ & ${+}0.105$ \\
+\addlinespace
+EI & F & Ridge & $-0.069$ & $-0.002$ & ${+}0.077$ & $-0.144$ & $-0.037$ & $-0.034$ \\
+EI & F & Random Forest & ${+}0.008$ & ${+}0.001$ & ${+}0.124$ & $-0.118$ & ${+}0.012$ & ${+}0.009$ \\
+EI & F & XGBoost & $-0.000$ & ${+}0.013$ & ${+}0.104$ & $-0.117$ & $-0.022$ & ${+}0.020$ \\
+EI & F & CatBoost & $-0.037$ & ${+}0.004$ & ${+}0.090$ & $-0.131$ & $-0.024$ & $-0.037$ \\
+EI & F & LightGBM & ${+}0.006$ & $-0.005$ & ${+}0.123$ & $-0.113$ & ${+}0.029$ & ${+}0.044$ \\
+\end{longtable}
+\endgroup

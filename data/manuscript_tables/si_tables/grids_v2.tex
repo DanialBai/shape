@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Hyperparameter grids. Every candidate of a grid was fitted and the one with the lowest MAE of the clipped predictions on the arm's development rows was kept. The boosting families used a learning rate of 0.05, at most 2,000 rounds and early stopping after 50 rounds without improvement on the development rows.}
+  \label{tab:si-grids}
+  \small
+  \begin{tabular}{@{}lrp{0.62\textwidth}@{}}
+    \toprule
+    Family & Candidates & Grid \\
+    \midrule
+    Ridge & 3 & \texttt{alpha} $\in\{0.1, 1, 10\}$ \\
+    Random Forest & 3 & \texttt{n\_estimators} $\in\{300\}$; \texttt{min\_samples\_leaf} $\in\{1, 2, 5\}$ \\
+    XGBoost & 4 & \texttt{max\_depth} $\in\{4, 6\}$; \texttt{min\_child\_weight} $\in\{1, 5\}$ \\
+    CatBoost & 4 & \texttt{depth} $\in\{6, 8\}$; \texttt{l2\_leaf\_reg} $\in\{3, 10\}$ \\
+    LightGBM & 4 & \texttt{num\_leaves} $\in\{31, 63\}$; \texttt{min\_child\_samples} $\in\{20, 50\}$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

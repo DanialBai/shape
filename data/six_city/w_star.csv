@@ -1,0 +1,511 @@
+city,target,family,scheme,segment,w_star
+E06000023_Bristol,EI,catboost,A,1900–1929,1.0
+E06000023_Bristol,EI,catboost,A,1930–1949,0.25
+E06000023_Bristol,EI,catboost,A,1950–1975,0.25
+E06000023_Bristol,EI,catboost,A,1976–2002,0.25
+E06000023_Bristol,EI,catboost,A,2003 or later,0.0
+E06000023_Bristol,EI,catboost,A,Before 1900,1.0
+E06000023_Bristol,EI,catboost,T,Flat,0.1
+E06000023_Bristol,EI,catboost,T,House,0.5
+E06000023_Bristol,EI,catboost,T,Maisonette,0.1
+E06000023_Bristol,EI,lightgbm,A,1900–1929,1.0
+E06000023_Bristol,EI,lightgbm,A,1930–1949,1.0
+E06000023_Bristol,EI,lightgbm,A,1950–1975,0.25
+E06000023_Bristol,EI,lightgbm,A,1976–2002,0.25
+E06000023_Bristol,EI,lightgbm,A,2003 or later,0.0
+E06000023_Bristol,EI,lightgbm,A,Before 1900,1.0
+E06000023_Bristol,EI,lightgbm,T,Flat,1.0
+E06000023_Bristol,EI,lightgbm,T,House,0.25
+E06000023_Bristol,EI,lightgbm,T,Maisonette,1.0
+E06000023_Bristol,EI,random_forest,A,1900–1929,1.0
+E06000023_Bristol,EI,random_forest,A,1930–1949,0.25
+E06000023_Bristol,EI,random_forest,A,1950–1975,0.25
+E06000023_Bristol,EI,random_forest,A,1976–2002,0.0
+E06000023_Bristol,EI,random_forest,A,2003 or later,0.0
+E06000023_Bristol,EI,random_forest,A,Before 1900,1.0
+E06000023_Bristol,EI,random_forest,T,Flat,0.0
+E06000023_Bristol,EI,random_forest,T,House,0.1
+E06000023_Bristol,EI,random_forest,T,Maisonette,0.1
+E06000023_Bristol,EI,ridge,A,1900–1929,0.0
+E06000023_Bristol,EI,ridge,A,1930–1949,0.0
+E06000023_Bristol,EI,ridge,A,1950–1975,0.0
+E06000023_Bristol,EI,ridge,A,1976–2002,0.0
+E06000023_Bristol,EI,ridge,A,2003 or later,0.0
+E06000023_Bristol,EI,ridge,A,Before 1900,0.0
+E06000023_Bristol,EI,ridge,T,Flat,0.1
+E06000023_Bristol,EI,ridge,T,House,0.0
+E06000023_Bristol,EI,ridge,T,Maisonette,0.1
+E06000023_Bristol,EI,xgboost,A,1900–1929,1.0
+E06000023_Bristol,EI,xgboost,A,1930–1949,0.25
+E06000023_Bristol,EI,xgboost,A,1950–1975,0.25
+E06000023_Bristol,EI,xgboost,A,1976–2002,0.25
+E06000023_Bristol,EI,xgboost,A,2003 or later,0.25
+E06000023_Bristol,EI,xgboost,A,Before 1900,1.0
+E06000023_Bristol,EI,xgboost,T,Flat,0.1
+E06000023_Bristol,EI,xgboost,T,House,0.25
+E06000023_Bristol,EI,xgboost,T,Maisonette,0.1
+E06000023_Bristol,SAP,catboost,A,1900–1929,1.0
+E06000023_Bristol,SAP,catboost,A,1930–1949,0.25
+E06000023_Bristol,SAP,catboost,A,1950–1975,0.25
+E06000023_Bristol,SAP,catboost,A,1976–2002,0.25
+E06000023_Bristol,SAP,catboost,A,2003 or later,0.0
+E06000023_Bristol,SAP,catboost,A,Before 1900,1.0
+E06000023_Bristol,SAP,catboost,T,Flat,0.1
+E06000023_Bristol,SAP,catboost,T,House,0.1
+E06000023_Bristol,SAP,catboost,T,Maisonette,0.25
+E06000023_Bristol,SAP,lightgbm,A,1900–1929,1.0
+E06000023_Bristol,SAP,lightgbm,A,1930–1949,1.0
+E06000023_Bristol,SAP,lightgbm,A,1950–1975,0.25
+E06000023_Bristol,SAP,lightgbm,A,1976–2002,0.25
+E06000023_Bristol,SAP,lightgbm,A,2003 or later,0.0
+E06000023_Bristol,SAP,lightgbm,A,Before 1900,1.0
+E06000023_Bristol,SAP,lightgbm,T,Flat,0.25
+E06000023_Bristol,SAP,lightgbm,T,House,0.25
+E06000023_Bristol,SAP,lightgbm,T,Maisonette,0.25
+E06000023_Bristol,SAP,random_forest,A,1900–1929,1.0
+E06000023_Bristol,SAP,random_forest,A,1930–1949,1.0
+E06000023_Bristol,SAP,random_forest,A,1950–1975,0.25
+E06000023_Bristol,SAP,random_forest,A,1976–2002,0.0
+E06000023_Bristol,SAP,random_forest,A,2003 or later,0.0
+E06000023_Bristol,SAP,random_forest,A,Before 1900,1.0
+E06000023_Bristol,SAP,random_forest,T,Flat,0.1
+E06000023_Bristol,SAP,random_forest,T,House,0.1
+E06000023_Bristol,SAP,random_forest,T,Maisonette,0.25
+E06000023_Bristol,SAP,ridge,A,1900–1929,0.0
+E06000023_Bristol,SAP,ridge,A,1930–1949,0.0
+E06000023_Bristol,SAP,ridge,A,1950–1975,0.0
+E06000023_Bristol,SAP,ridge,A,1976–2002,0.0
+E06000023_Bristol,SAP,ridge,A,2003 or later,0.0
+E06000023_Bristol,SAP,ridge,A,Before 1900,0.0
+E06000023_Bristol,SAP,ridge,T,Flat,0.1
+E06000023_Bristol,SAP,ridge,T,House,0.0
+E06000023_Bristol,SAP,ridge,T,Maisonette,0.1
+E06000023_Bristol,SAP,xgboost,A,1900–1929,1.0
+E06000023_Bristol,SAP,xgboost,A,1930–1949,0.25
+E06000023_Bristol,SAP,xgboost,A,1950–1975,0.25
+E06000023_Bristol,SAP,xgboost,A,1976–2002,0.25
+E06000023_Bristol,SAP,xgboost,A,2003 or later,0.25
+E06000023_Bristol,SAP,xgboost,A,Before 1900,1.0
+E06000023_Bristol,SAP,xgboost,T,Flat,0.1
+E06000023_Bristol,SAP,xgboost,T,House,1.0
+E06000023_Bristol,SAP,xgboost,T,Maisonette,0.25
+E08000003_Manchester,EI,catboost,A,1900–1929,1.0
+E08000003_Manchester,EI,catboost,A,1930–1949,0.25
+E08000003_Manchester,EI,catboost,A,1950–1975,1.0
+E08000003_Manchester,EI,catboost,A,1976–2002,0.25
+E08000003_Manchester,EI,catboost,A,2003 or later,0.0
+E08000003_Manchester,EI,catboost,A,Before 1900,0.25
+E08000003_Manchester,EI,catboost,T,Flat,0.0
+E08000003_Manchester,EI,catboost,T,House,0.25
+E08000003_Manchester,EI,lightgbm,A,1900–1929,1.0
+E08000003_Manchester,EI,lightgbm,A,1930–1949,0.25
+E08000003_Manchester,EI,lightgbm,A,1950–1975,0.25
+E08000003_Manchester,EI,lightgbm,A,1976–2002,0.25
+E08000003_Manchester,EI,lightgbm,A,2003 or later,0.25
+E08000003_Manchester,EI,lightgbm,A,Before 1900,1.0
+E08000003_Manchester,EI,lightgbm,T,Flat,0.25
+E08000003_Manchester,EI,lightgbm,T,House,0.1
+E08000003_Manchester,EI,random_forest,A,1900–1929,0.25
+E08000003_Manchester,EI,random_forest,A,1930–1949,0.25
+E08000003_Manchester,EI,random_forest,A,1950–1975,1.0
+E08000003_Manchester,EI,random_forest,A,1976–2002,1.0
+E08000003_Manchester,EI,random_forest,A,2003 or later,0.25
+E08000003_Manchester,EI,random_forest,A,Before 1900,1.0
+E08000003_Manchester,EI,random_forest,T,Flat,0.1
+E08000003_Manchester,EI,random_forest,T,House,0.25
+E08000003_Manchester,EI,ridge,A,1900–1929,0.0
+E08000003_Manchester,EI,ridge,A,1930–1949,0.0
+E08000003_Manchester,EI,ridge,A,1950–1975,0.25
+E08000003_Manchester,EI,ridge,A,1976–2002,0.25
+E08000003_Manchester,EI,ridge,A,2003 or later,0.0
+E08000003_Manchester,EI,ridge,A,Before 1900,0.0
+E08000003_Manchester,EI,ridge,T,Flat,0.0
+E08000003_Manchester,EI,ridge,T,House,0.0
+E08000003_Manchester,EI,xgboost,A,1900–1929,1.0
+E08000003_Manchester,EI,xgboost,A,1930–1949,0.25
+E08000003_Manchester,EI,xgboost,A,1950–1975,0.25
+E08000003_Manchester,EI,xgboost,A,1976–2002,0.25
+E08000003_Manchester,EI,xgboost,A,2003 or later,0.0
+E08000003_Manchester,EI,xgboost,A,Before 1900,1.0
+E08000003_Manchester,EI,xgboost,T,Flat,0.5
+E08000003_Manchester,EI,xgboost,T,House,0.25
+E08000003_Manchester,SAP,catboost,A,1900–1929,0.25
+E08000003_Manchester,SAP,catboost,A,1930–1949,0.25
+E08000003_Manchester,SAP,catboost,A,1950–1975,0.25
+E08000003_Manchester,SAP,catboost,A,1976–2002,0.25
+E08000003_Manchester,SAP,catboost,A,2003 or later,0.0
+E08000003_Manchester,SAP,catboost,A,Before 1900,0.25
+E08000003_Manchester,SAP,catboost,T,Flat,0.25
+E08000003_Manchester,SAP,catboost,T,House,0.25
+E08000003_Manchester,SAP,lightgbm,A,1900–1929,1.0
+E08000003_Manchester,SAP,lightgbm,A,1930–1949,0.25
+E08000003_Manchester,SAP,lightgbm,A,1950–1975,0.25
+E08000003_Manchester,SAP,lightgbm,A,1976–2002,0.25
+E08000003_Manchester,SAP,lightgbm,A,2003 or later,0.0
+E08000003_Manchester,SAP,lightgbm,A,Before 1900,0.25
+E08000003_Manchester,SAP,lightgbm,T,Flat,1.0
+E08000003_Manchester,SAP,lightgbm,T,House,0.25
+E08000003_Manchester,SAP,random_forest,A,1900–1929,0.25
+E08000003_Manchester,SAP,random_forest,A,1930–1949,1.0
+E08000003_Manchester,SAP,random_forest,A,1950–1975,0.25
+E08000003_Manchester,SAP,random_forest,A,1976–2002,1.0
+E08000003_Manchester,SAP,random_forest,A,2003 or later,0.25
+E08000003_Manchester,SAP,random_forest,A,Before 1900,0.25
+E08000003_Manchester,SAP,random_forest,T,Flat,0.1
+E08000003_Manchester,SAP,random_forest,T,House,0.25
+E08000003_Manchester,SAP,ridge,A,1900–1929,0.0
+E08000003_Manchester,SAP,ridge,A,1930–1949,0.0
+E08000003_Manchester,SAP,ridge,A,1950–1975,0.25
+E08000003_Manchester,SAP,ridge,A,1976–2002,0.0
+E08000003_Manchester,SAP,ridge,A,2003 or later,0.0
+E08000003_Manchester,SAP,ridge,A,Before 1900,0.25
+E08000003_Manchester,SAP,ridge,T,Flat,0.0
+E08000003_Manchester,SAP,ridge,T,House,0.0
+E08000003_Manchester,SAP,xgboost,A,1900–1929,0.25
+E08000003_Manchester,SAP,xgboost,A,1930–1949,0.25
+E08000003_Manchester,SAP,xgboost,A,1950–1975,0.25
+E08000003_Manchester,SAP,xgboost,A,1976–2002,0.0
+E08000003_Manchester,SAP,xgboost,A,2003 or later,0.25
+E08000003_Manchester,SAP,xgboost,A,Before 1900,1.0
+E08000003_Manchester,SAP,xgboost,T,Flat,0.1
+E08000003_Manchester,SAP,xgboost,T,House,0.5
+E08000012_Liverpool,EI,catboost,A,1900–1929,1.0
+E08000012_Liverpool,EI,catboost,A,1930–1949,0.25
+E08000012_Liverpool,EI,catboost,A,1950–1975,0.25
+E08000012_Liverpool,EI,catboost,A,1976–2002,0.25
+E08000012_Liverpool,EI,catboost,A,2003 or later,0.25
+E08000012_Liverpool,EI,catboost,A,Before 1900,1.0
+E08000012_Liverpool,EI,catboost,T,Bungalow,0.1
+E08000012_Liverpool,EI,catboost,T,Flat,0.5
+E08000012_Liverpool,EI,catboost,T,House,0.25
+E08000012_Liverpool,EI,lightgbm,A,1900–1929,1.0
+E08000012_Liverpool,EI,lightgbm,A,1930–1949,1.0
+E08000012_Liverpool,EI,lightgbm,A,1950–1975,0.25
+E08000012_Liverpool,EI,lightgbm,A,1976–2002,0.25
+E08000012_Liverpool,EI,lightgbm,A,2003 or later,0.25
+E08000012_Liverpool,EI,lightgbm,A,Before 1900,1.0
+E08000012_Liverpool,EI,lightgbm,T,Bungalow,0.5
+E08000012_Liverpool,EI,lightgbm,T,Flat,0.1
+E08000012_Liverpool,EI,lightgbm,T,House,0.5
+E08000012_Liverpool,EI,random_forest,A,1900–1929,1.0
+E08000012_Liverpool,EI,random_forest,A,1930–1949,0.25
+E08000012_Liverpool,EI,random_forest,A,1950–1975,0.25
+E08000012_Liverpool,EI,random_forest,A,1976–2002,1.0
+E08000012_Liverpool,EI,random_forest,A,2003 or later,0.0
+E08000012_Liverpool,EI,random_forest,A,Before 1900,0.25
+E08000012_Liverpool,EI,random_forest,T,Bungalow,1.0
+E08000012_Liverpool,EI,random_forest,T,Flat,0.25
+E08000012_Liverpool,EI,random_forest,T,House,0.5
+E08000012_Liverpool,EI,ridge,A,1900–1929,0.0
+E08000012_Liverpool,EI,ridge,A,1930–1949,0.0
+E08000012_Liverpool,EI,ridge,A,1950–1975,0.0
+E08000012_Liverpool,EI,ridge,A,1976–2002,0.0
+E08000012_Liverpool,EI,ridge,A,2003 or later,0.0
+E08000012_Liverpool,EI,ridge,A,Before 1900,0.25
+E08000012_Liverpool,EI,ridge,T,Bungalow,0.1
+E08000012_Liverpool,EI,ridge,T,Flat,0.0
+E08000012_Liverpool,EI,ridge,T,House,0.0
+E08000012_Liverpool,EI,xgboost,A,1900–1929,1.0
+E08000012_Liverpool,EI,xgboost,A,1930–1949,1.0
+E08000012_Liverpool,EI,xgboost,A,1950–1975,0.25
+E08000012_Liverpool,EI,xgboost,A,1976–2002,0.25
+E08000012_Liverpool,EI,xgboost,A,2003 or later,0.0
+E08000012_Liverpool,EI,xgboost,A,Before 1900,1.0
+E08000012_Liverpool,EI,xgboost,T,Bungalow,0.1
+E08000012_Liverpool,EI,xgboost,T,Flat,0.25
+E08000012_Liverpool,EI,xgboost,T,House,0.1
+E08000012_Liverpool,SAP,catboost,A,1900–1929,0.25
+E08000012_Liverpool,SAP,catboost,A,1930–1949,1.0
+E08000012_Liverpool,SAP,catboost,A,1950–1975,0.25
+E08000012_Liverpool,SAP,catboost,A,1976–2002,0.25
+E08000012_Liverpool,SAP,catboost,A,2003 or later,0.0
+E08000012_Liverpool,SAP,catboost,A,Before 1900,1.0
+E08000012_Liverpool,SAP,catboost,T,Bungalow,0.1
+E08000012_Liverpool,SAP,catboost,T,Flat,0.25
+E08000012_Liverpool,SAP,catboost,T,House,0.1
+E08000012_Liverpool,SAP,lightgbm,A,1900–1929,0.25
+E08000012_Liverpool,SAP,lightgbm,A,1930–1949,1.0
+E08000012_Liverpool,SAP,lightgbm,A,1950–1975,0.25
+E08000012_Liverpool,SAP,lightgbm,A,1976–2002,0.25
+E08000012_Liverpool,SAP,lightgbm,A,2003 or later,0.25
+E08000012_Liverpool,SAP,lightgbm,A,Before 1900,1.0
+E08000012_Liverpool,SAP,lightgbm,T,Bungalow,0.25
+E08000012_Liverpool,SAP,lightgbm,T,Flat,0.25
+E08000012_Liverpool,SAP,lightgbm,T,House,0.1
+E08000012_Liverpool,SAP,random_forest,A,1900–1929,0.25
+E08000012_Liverpool,SAP,random_forest,A,1930–1949,1.0
+E08000012_Liverpool,SAP,random_forest,A,1950–1975,0.25
+E08000012_Liverpool,SAP,random_forest,A,1976–2002,0.25
+E08000012_Liverpool,SAP,random_forest,A,2003 or later,0.0
+E08000012_Liverpool,SAP,random_forest,A,Before 1900,1.0
+E08000012_Liverpool,SAP,random_forest,T,Bungalow,1.0
+E08000012_Liverpool,SAP,random_forest,T,Flat,0.1
+E08000012_Liverpool,SAP,random_forest,T,House,0.25
+E08000012_Liverpool,SAP,ridge,A,1900–1929,0.0
+E08000012_Liverpool,SAP,ridge,A,1930–1949,0.0
+E08000012_Liverpool,SAP,ridge,A,1950–1975,0.0
+E08000012_Liverpool,SAP,ridge,A,1976–2002,0.0
+E08000012_Liverpool,SAP,ridge,A,2003 or later,0.0
+E08000012_Liverpool,SAP,ridge,A,Before 1900,0.25
+E08000012_Liverpool,SAP,ridge,T,Bungalow,0.1
+E08000012_Liverpool,SAP,ridge,T,Flat,0.0
+E08000012_Liverpool,SAP,ridge,T,House,0.0
+E08000012_Liverpool,SAP,xgboost,A,1900–1929,0.25
+E08000012_Liverpool,SAP,xgboost,A,1930–1949,1.0
+E08000012_Liverpool,SAP,xgboost,A,1950–1975,0.25
+E08000012_Liverpool,SAP,xgboost,A,1976–2002,0.25
+E08000012_Liverpool,SAP,xgboost,A,2003 or later,0.25
+E08000012_Liverpool,SAP,xgboost,A,Before 1900,0.25
+E08000012_Liverpool,SAP,xgboost,T,Bungalow,0.1
+E08000012_Liverpool,SAP,xgboost,T,Flat,0.1
+E08000012_Liverpool,SAP,xgboost,T,House,0.1
+E08000025_Birmingham,EI,catboost,A,1900–1929,0.25
+E08000025_Birmingham,EI,catboost,A,1930–1949,0.25
+E08000025_Birmingham,EI,catboost,A,1950–1975,0.25
+E08000025_Birmingham,EI,catboost,A,1976–2002,0.25
+E08000025_Birmingham,EI,catboost,A,2003 or later,0.0
+E08000025_Birmingham,EI,catboost,A,Before 1900,1.0
+E08000025_Birmingham,EI,catboost,T,Bungalow,0.1
+E08000025_Birmingham,EI,catboost,T,Flat,0.5
+E08000025_Birmingham,EI,catboost,T,House,0.25
+E08000025_Birmingham,EI,catboost,T,Maisonette,0.1
+E08000025_Birmingham,EI,lightgbm,A,1900–1929,1.0
+E08000025_Birmingham,EI,lightgbm,A,1930–1949,1.0
+E08000025_Birmingham,EI,lightgbm,A,1950–1975,0.25
+E08000025_Birmingham,EI,lightgbm,A,1976–2002,0.25
+E08000025_Birmingham,EI,lightgbm,A,2003 or later,0.25
+E08000025_Birmingham,EI,lightgbm,A,Before 1900,0.25
+E08000025_Birmingham,EI,lightgbm,T,Bungalow,0.25
+E08000025_Birmingham,EI,lightgbm,T,Flat,0.1
+E08000025_Birmingham,EI,lightgbm,T,House,0.5
+E08000025_Birmingham,EI,lightgbm,T,Maisonette,0.1
+E08000025_Birmingham,EI,random_forest,A,1900–1929,1.0
+E08000025_Birmingham,EI,random_forest,A,1930–1949,0.25
+E08000025_Birmingham,EI,random_forest,A,1950–1975,0.25
+E08000025_Birmingham,EI,random_forest,A,1976–2002,0.25
+E08000025_Birmingham,EI,random_forest,A,2003 or later,0.0
+E08000025_Birmingham,EI,random_forest,A,Before 1900,0.25
+E08000025_Birmingham,EI,random_forest,T,Bungalow,0.1
+E08000025_Birmingham,EI,random_forest,T,Flat,0.0
+E08000025_Birmingham,EI,random_forest,T,House,0.1
+E08000025_Birmingham,EI,random_forest,T,Maisonette,0.1
+E08000025_Birmingham,EI,ridge,A,1900–1929,0.0
+E08000025_Birmingham,EI,ridge,A,1930–1949,0.0
+E08000025_Birmingham,EI,ridge,A,1950–1975,0.0
+E08000025_Birmingham,EI,ridge,A,1976–2002,0.0
+E08000025_Birmingham,EI,ridge,A,2003 or later,0.0
+E08000025_Birmingham,EI,ridge,A,Before 1900,0.25
+E08000025_Birmingham,EI,ridge,T,Bungalow,0.1
+E08000025_Birmingham,EI,ridge,T,Flat,0.1
+E08000025_Birmingham,EI,ridge,T,House,0.0
+E08000025_Birmingham,EI,ridge,T,Maisonette,0.1
+E08000025_Birmingham,EI,xgboost,A,1900–1929,0.25
+E08000025_Birmingham,EI,xgboost,A,1930–1949,1.0
+E08000025_Birmingham,EI,xgboost,A,1950–1975,0.25
+E08000025_Birmingham,EI,xgboost,A,1976–2002,0.25
+E08000025_Birmingham,EI,xgboost,A,2003 or later,0.0
+E08000025_Birmingham,EI,xgboost,A,Before 1900,0.25
+E08000025_Birmingham,EI,xgboost,T,Bungalow,0.25
+E08000025_Birmingham,EI,xgboost,T,Flat,0.25
+E08000025_Birmingham,EI,xgboost,T,House,0.5
+E08000025_Birmingham,EI,xgboost,T,Maisonette,0.1
+E08000025_Birmingham,SAP,catboost,A,1900–1929,1.0
+E08000025_Birmingham,SAP,catboost,A,1930–1949,1.0
+E08000025_Birmingham,SAP,catboost,A,1950–1975,0.25
+E08000025_Birmingham,SAP,catboost,A,1976–2002,0.25
+E08000025_Birmingham,SAP,catboost,A,2003 or later,0.0
+E08000025_Birmingham,SAP,catboost,A,Before 1900,1.0
+E08000025_Birmingham,SAP,catboost,T,Bungalow,0.1
+E08000025_Birmingham,SAP,catboost,T,Flat,0.1
+E08000025_Birmingham,SAP,catboost,T,House,0.25
+E08000025_Birmingham,SAP,catboost,T,Maisonette,0.5
+E08000025_Birmingham,SAP,lightgbm,A,1900–1929,1.0
+E08000025_Birmingham,SAP,lightgbm,A,1930–1949,1.0
+E08000025_Birmingham,SAP,lightgbm,A,1950–1975,0.25
+E08000025_Birmingham,SAP,lightgbm,A,1976–2002,0.25
+E08000025_Birmingham,SAP,lightgbm,A,2003 or later,0.25
+E08000025_Birmingham,SAP,lightgbm,A,Before 1900,0.25
+E08000025_Birmingham,SAP,lightgbm,T,Bungalow,0.5
+E08000025_Birmingham,SAP,lightgbm,T,Flat,0.25
+E08000025_Birmingham,SAP,lightgbm,T,House,0.25
+E08000025_Birmingham,SAP,lightgbm,T,Maisonette,0.1
+E08000025_Birmingham,SAP,random_forest,A,1900–1929,0.25
+E08000025_Birmingham,SAP,random_forest,A,1930–1949,1.0
+E08000025_Birmingham,SAP,random_forest,A,1950–1975,0.25
+E08000025_Birmingham,SAP,random_forest,A,1976–2002,0.0
+E08000025_Birmingham,SAP,random_forest,A,2003 or later,0.0
+E08000025_Birmingham,SAP,random_forest,A,Before 1900,1.0
+E08000025_Birmingham,SAP,random_forest,T,Bungalow,0.5
+E08000025_Birmingham,SAP,random_forest,T,Flat,0.1
+E08000025_Birmingham,SAP,random_forest,T,House,1.0
+E08000025_Birmingham,SAP,random_forest,T,Maisonette,0.1
+E08000025_Birmingham,SAP,ridge,A,1900–1929,0.0
+E08000025_Birmingham,SAP,ridge,A,1930–1949,0.0
+E08000025_Birmingham,SAP,ridge,A,1950–1975,0.0
+E08000025_Birmingham,SAP,ridge,A,1976–2002,0.0
+E08000025_Birmingham,SAP,ridge,A,2003 or later,0.0
+E08000025_Birmingham,SAP,ridge,A,Before 1900,0.25
+E08000025_Birmingham,SAP,ridge,T,Bungalow,0.0
+E08000025_Birmingham,SAP,ridge,T,Flat,0.1
+E08000025_Birmingham,SAP,ridge,T,House,0.0
+E08000025_Birmingham,SAP,ridge,T,Maisonette,0.1
+E08000025_Birmingham,SAP,xgboost,A,1900–1929,0.25
+E08000025_Birmingham,SAP,xgboost,A,1930–1949,1.0
+E08000025_Birmingham,SAP,xgboost,A,1950–1975,0.25
+E08000025_Birmingham,SAP,xgboost,A,1976–2002,0.25
+E08000025_Birmingham,SAP,xgboost,A,2003 or later,0.0
+E08000025_Birmingham,SAP,xgboost,A,Before 1900,1.0
+E08000025_Birmingham,SAP,xgboost,T,Bungalow,0.1
+E08000025_Birmingham,SAP,xgboost,T,Flat,0.25
+E08000025_Birmingham,SAP,xgboost,T,House,0.0
+E08000025_Birmingham,SAP,xgboost,T,Maisonette,0.1
+E08000029_Solihull,EI,catboost,A,1930–1949,1.0
+E08000029_Solihull,EI,catboost,A,1950–1975,0.25
+E08000029_Solihull,EI,catboost,A,1976–2002,0.25
+E08000029_Solihull,EI,catboost,A,2003 or later,0.0
+E08000029_Solihull,EI,catboost,T,Flat,0.1
+E08000029_Solihull,EI,catboost,T,House,0.25
+E08000029_Solihull,EI,lightgbm,A,1930–1949,1.0
+E08000029_Solihull,EI,lightgbm,A,1950–1975,1.0
+E08000029_Solihull,EI,lightgbm,A,1976–2002,0.25
+E08000029_Solihull,EI,lightgbm,A,2003 or later,0.25
+E08000029_Solihull,EI,lightgbm,T,Flat,0.1
+E08000029_Solihull,EI,lightgbm,T,House,0.5
+E08000029_Solihull,EI,random_forest,A,1930–1949,1.0
+E08000029_Solihull,EI,random_forest,A,1950–1975,0.25
+E08000029_Solihull,EI,random_forest,A,1976–2002,1.0
+E08000029_Solihull,EI,random_forest,A,2003 or later,0.0
+E08000029_Solihull,EI,random_forest,T,Flat,0.1
+E08000029_Solihull,EI,random_forest,T,House,0.1
+E08000029_Solihull,EI,ridge,A,1930–1949,0.25
+E08000029_Solihull,EI,ridge,A,1950–1975,0.25
+E08000029_Solihull,EI,ridge,A,1976–2002,0.0
+E08000029_Solihull,EI,ridge,A,2003 or later,0.0
+E08000029_Solihull,EI,ridge,T,Flat,0.1
+E08000029_Solihull,EI,ridge,T,House,0.1
+E08000029_Solihull,EI,xgboost,A,1930–1949,1.0
+E08000029_Solihull,EI,xgboost,A,1950–1975,0.25
+E08000029_Solihull,EI,xgboost,A,1976–2002,0.25
+E08000029_Solihull,EI,xgboost,A,2003 or later,0.0
+E08000029_Solihull,EI,xgboost,T,Flat,0.1
+E08000029_Solihull,EI,xgboost,T,House,0.25
+E08000029_Solihull,SAP,catboost,A,1930–1949,1.0
+E08000029_Solihull,SAP,catboost,A,1950–1975,0.25
+E08000029_Solihull,SAP,catboost,A,1976–2002,0.25
+E08000029_Solihull,SAP,catboost,A,2003 or later,0.25
+E08000029_Solihull,SAP,catboost,T,Flat,0.5
+E08000029_Solihull,SAP,catboost,T,House,0.5
+E08000029_Solihull,SAP,lightgbm,A,1930–1949,1.0
+E08000029_Solihull,SAP,lightgbm,A,1950–1975,0.25
+E08000029_Solihull,SAP,lightgbm,A,1976–2002,0.25
+E08000029_Solihull,SAP,lightgbm,A,2003 or later,0.0
+E08000029_Solihull,SAP,lightgbm,T,Flat,0.25
+E08000029_Solihull,SAP,lightgbm,T,House,0.25
+E08000029_Solihull,SAP,random_forest,A,1930–1949,1.0
+E08000029_Solihull,SAP,random_forest,A,1950–1975,0.25
+E08000029_Solihull,SAP,random_forest,A,1976–2002,0.25
+E08000029_Solihull,SAP,random_forest,A,2003 or later,0.0
+E08000029_Solihull,SAP,random_forest,T,Flat,0.1
+E08000029_Solihull,SAP,random_forest,T,House,0.0
+E08000029_Solihull,SAP,ridge,A,1930–1949,0.25
+E08000029_Solihull,SAP,ridge,A,1950–1975,0.25
+E08000029_Solihull,SAP,ridge,A,1976–2002,0.0
+E08000029_Solihull,SAP,ridge,A,2003 or later,0.0
+E08000029_Solihull,SAP,ridge,T,Flat,0.1
+E08000029_Solihull,SAP,ridge,T,House,0.0
+E08000029_Solihull,SAP,xgboost,A,1930–1949,1.0
+E08000029_Solihull,SAP,xgboost,A,1950–1975,0.25
+E08000029_Solihull,SAP,xgboost,A,1976–2002,0.25
+E08000029_Solihull,SAP,xgboost,A,2003 or later,0.0
+E08000029_Solihull,SAP,xgboost,T,Flat,0.25
+E08000029_Solihull,SAP,xgboost,T,House,1.0
+E09000033_Westminster,EI,catboost,A,1900–1929,1.0
+E09000033_Westminster,EI,catboost,A,1930–1949,0.25
+E09000033_Westminster,EI,catboost,A,1950–1975,0.25
+E09000033_Westminster,EI,catboost,A,1976–2002,0.25
+E09000033_Westminster,EI,catboost,A,2003 or later,0.25
+E09000033_Westminster,EI,catboost,A,Before 1900,1.0
+E09000033_Westminster,EI,catboost,T,Flat,0.5
+E09000033_Westminster,EI,catboost,T,House,0.25
+E09000033_Westminster,EI,catboost,T,Maisonette,0.5
+E09000033_Westminster,EI,lightgbm,A,1900–1929,0.25
+E09000033_Westminster,EI,lightgbm,A,1930–1949,0.25
+E09000033_Westminster,EI,lightgbm,A,1950–1975,0.25
+E09000033_Westminster,EI,lightgbm,A,1976–2002,0.25
+E09000033_Westminster,EI,lightgbm,A,2003 or later,0.25
+E09000033_Westminster,EI,lightgbm,A,Before 1900,1.0
+E09000033_Westminster,EI,lightgbm,T,Flat,0.1
+E09000033_Westminster,EI,lightgbm,T,House,0.1
+E09000033_Westminster,EI,lightgbm,T,Maisonette,0.5
+E09000033_Westminster,EI,random_forest,A,1900–1929,0.25
+E09000033_Westminster,EI,random_forest,A,1930–1949,0.25
+E09000033_Westminster,EI,random_forest,A,1950–1975,0.25
+E09000033_Westminster,EI,random_forest,A,1976–2002,0.25
+E09000033_Westminster,EI,random_forest,A,2003 or later,0.0
+E09000033_Westminster,EI,random_forest,A,Before 1900,0.25
+E09000033_Westminster,EI,random_forest,T,Flat,0.25
+E09000033_Westminster,EI,random_forest,T,House,0.1
+E09000033_Westminster,EI,random_forest,T,Maisonette,1.0
+E09000033_Westminster,EI,ridge,A,1900–1929,0.25
+E09000033_Westminster,EI,ridge,A,1930–1949,0.0
+E09000033_Westminster,EI,ridge,A,1950–1975,0.0
+E09000033_Westminster,EI,ridge,A,1976–2002,0.0
+E09000033_Westminster,EI,ridge,A,2003 or later,0.0
+E09000033_Westminster,EI,ridge,A,Before 1900,0.0
+E09000033_Westminster,EI,ridge,T,Flat,0.0
+E09000033_Westminster,EI,ridge,T,House,0.0
+E09000033_Westminster,EI,ridge,T,Maisonette,0.1
+E09000033_Westminster,EI,xgboost,A,1900–1929,0.25
+E09000033_Westminster,EI,xgboost,A,1930–1949,0.25
+E09000033_Westminster,EI,xgboost,A,1950–1975,0.25
+E09000033_Westminster,EI,xgboost,A,1976–2002,0.25
+E09000033_Westminster,EI,xgboost,A,2003 or later,0.0
+E09000033_Westminster,EI,xgboost,A,Before 1900,1.0
+E09000033_Westminster,EI,xgboost,T,Flat,0.1
+E09000033_Westminster,EI,xgboost,T,House,0.1
+E09000033_Westminster,EI,xgboost,T,Maisonette,0.25
+E09000033_Westminster,SAP,catboost,A,1900–1929,1.0
+E09000033_Westminster,SAP,catboost,A,1930–1949,0.25
+E09000033_Westminster,SAP,catboost,A,1950–1975,0.25
+E09000033_Westminster,SAP,catboost,A,1976–2002,1.0
+E09000033_Westminster,SAP,catboost,A,2003 or later,0.25
+E09000033_Westminster,SAP,catboost,A,Before 1900,1.0
+E09000033_Westminster,SAP,catboost,T,Flat,0.5
+E09000033_Westminster,SAP,catboost,T,House,0.5
+E09000033_Westminster,SAP,catboost,T,Maisonette,0.25
+E09000033_Westminster,SAP,lightgbm,A,1900–1929,1.0
+E09000033_Westminster,SAP,lightgbm,A,1930–1949,0.25
+E09000033_Westminster,SAP,lightgbm,A,1950–1975,0.25
+E09000033_Westminster,SAP,lightgbm,A,1976–2002,0.25
+E09000033_Westminster,SAP,lightgbm,A,2003 or later,0.25
+E09000033_Westminster,SAP,lightgbm,A,Before 1900,1.0
+E09000033_Westminster,SAP,lightgbm,T,Flat,0.5
+E09000033_Westminster,SAP,lightgbm,T,House,0.5
+E09000033_Westminster,SAP,lightgbm,T,Maisonette,0.5
+E09000033_Westminster,SAP,random_forest,A,1900–1929,0.25
+E09000033_Westminster,SAP,random_forest,A,1930–1949,0.25
+E09000033_Westminster,SAP,random_forest,A,1950–1975,0.25
+E09000033_Westminster,SAP,random_forest,A,1976–2002,0.25
+E09000033_Westminster,SAP,random_forest,A,2003 or later,0.0
+E09000033_Westminster,SAP,random_forest,A,Before 1900,0.25
+E09000033_Westminster,SAP,random_forest,T,Flat,0.5
+E09000033_Westminster,SAP,random_forest,T,House,0.25
+E09000033_Westminster,SAP,random_forest,T,Maisonette,0.1
+E09000033_Westminster,SAP,ridge,A,1900–1929,0.25
+E09000033_Westminster,SAP,ridge,A,1930–1949,0.0
+E09000033_Westminster,SAP,ridge,A,1950–1975,0.0
+E09000033_Westminster,SAP,ridge,A,1976–2002,0.0
+E09000033_Westminster,SAP,ridge,A,2003 or later,0.0
+E09000033_Westminster,SAP,ridge,A,Before 1900,0.0
+E09000033_Westminster,SAP,ridge,T,Flat,0.1
+E09000033_Westminster,SAP,ridge,T,House,0.0
+E09000033_Westminster,SAP,ridge,T,Maisonette,0.1
+E09000033_Westminster,SAP,xgboost,A,1900–1929,0.25
+E09000033_Westminster,SAP,xgboost,A,1930–1949,0.25
+E09000033_Westminster,SAP,xgboost,A,1950–1975,0.25
+E09000033_Westminster,SAP,xgboost,A,1976–2002,0.25
+E09000033_Westminster,SAP,xgboost,A,2003 or later,0.0
+E09000033_Westminster,SAP,xgboost,A,Before 1900,1.0
+E09000033_Westminster,SAP,xgboost,T,Flat,0.25
+E09000033_Westminster,SAP,xgboost,T,House,0.25
+E09000033_Westminster,SAP,xgboost,T,Maisonette,0.5

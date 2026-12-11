@@ -1,0 +1,35 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Development pooling curves: six-city pooled out-of-fold $\mathrm{MAE}(P_w)-\mathrm{MAE}(G)$ over the dwellings in modelled segments, in rating points ($w=0$ is $P_0$ and $w=1$ is $P_1$).}
+  \label{tab:si-development-curves}
+  \footnotesize
+  \begin{tabular}{@{}lllrrrrr@{}}
+    \toprule
+    Target & Scheme & Family & $w=0$ & $0.1$ & $0.25$ & $0.5$ & $1$ \\
+    \midrule
+    SAP & T & Ridge & $-0.110$ & $-0.102$ & $-0.081$ & $-0.050$ & $-0.002$ \\
+    SAP & T & Random Forest & ${+}0.021$ & $-0.010$ & $-0.006$ & $-0.002$ & $-0.001$ \\
+    SAP & T & XGBoost & ${+}0.017$ & $-0.010$ & $-0.008$ & $-0.003$ & ${+}0.011$ \\
+    SAP & T & CatBoost & ${+}0.035$ & ${+}0.002$ & ${+}0.001$ & ${+}0.007$ & ${+}0.011$ \\
+    SAP & T & LightGBM & ${+}0.058$ & ${+}0.001$ & $-0.003$ & ${+}0.001$ & ${+}0.012$ \\
+    \addlinespace
+    SAP & A & Ridge & $-0.253$ & -- & $-0.151$ & -- & ${+}0.008$ \\
+    SAP & A & Random Forest & ${+}0.037$ & -- & $-0.019$ & -- & ${+}0.000$ \\
+    SAP & A & XGBoost & ${+}0.051$ & -- & $-0.012$ & -- & ${+}0.023$ \\
+    SAP & A & CatBoost & ${+}0.068$ & -- & ${+}0.000$ & -- & ${+}0.026$ \\
+    SAP & A & LightGBM & ${+}0.105$ & -- & $-0.005$ & -- & ${+}0.016$ \\
+    \addlinespace
+    EI & T & Ridge & $-0.106$ & $-0.099$ & $-0.076$ & $-0.047$ & ${+}0.001$ \\
+    EI & T & Random Forest & ${+}0.002$ & $-0.019$ & $-0.011$ & $-0.010$ & ${+}0.002$ \\
+    EI & T & XGBoost & ${+}0.023$ & $-0.009$ & $-0.010$ & $-0.002$ & ${+}0.006$ \\
+    EI & T & CatBoost & ${+}0.028$ & $-0.002$ & $-0.007$ & $-0.007$ & ${+}0.008$ \\
+    EI & T & LightGBM & ${+}0.045$ & $-0.011$ & $-0.015$ & $-0.015$ & ${+}0.002$ \\
+    \addlinespace
+    EI & A & Ridge & $-0.202$ & -- & $-0.138$ & -- & $-0.003$ \\
+    EI & A & Random Forest & ${+}0.061$ & -- & $-0.025$ & -- & ${+}0.003$ \\
+    EI & A & XGBoost & ${+}0.073$ & -- & $-0.006$ & -- & ${+}0.022$ \\
+    EI & A & CatBoost & ${+}0.082$ & -- & $-0.005$ & -- & ${+}0.024$ \\
+    EI & A & LightGBM & ${+}0.130$ & -- & $-0.021$ & -- & ${+}0.005$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

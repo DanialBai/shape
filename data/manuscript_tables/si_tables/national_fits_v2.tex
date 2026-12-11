@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Fits of the national study. Each shared model was fitted once on 1,197,747 dwellings of all authorities, tuned on 257,919 and applied to 373,315 test candidates, on 16 cores. The boosted shared models selected the last of the 2,000 registered rounds. Local fits covered 315 authorities, and a borrowing weight was chosen in 221 authority--type cells per family (155 House, 66 Flat).}
+  \label{tab:si-national-fits}
+  \footnotesize
+  \begin{tabular}{@{}llrrr@{}}
+    \toprule
+    Shared model & Selected setting & Selected round & Validation MAE & Fit time \\
+    \midrule
+    Ridge & alpha 10 & -- & 5.236 & 2 min \\
+    Random Forest & leaf size 5, 300 trees & -- & 5.061 & 20 h 41 min \\
+    XGBoost & depth 6, minimum child weight 5 & 2,000 & 5.031 & 28 h 17 min \\
+    CatBoost & depth 8, L2 3.0 & 2,000 & 4.999 & 1 h 03 min \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{1.5ex}
+  \begin{tabular}{@{}l*{5}{>{\raggedleft\arraybackslash}p{1.25cm}}@{}}
+    \toprule
+    & \multicolumn{5}{c}{Cells by chosen weight on other housing types} \\
+    \cmidrule(l){2-6}
+    Local model & 0 & 0.1 & 0.25 & 0.5 & 1 \\
+    \midrule
+    Ridge & 7 & 50 & 86 & 73 & 5 \\
+    Random Forest & 32 & 57 & 37 & 42 & 53 \\
+    XGBoost & 14 & 38 & 63 & 64 & 42 \\
+    CatBoost & 50 & 65 & 45 & 42 & 19 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Exploratory analysis X1 (development data): six-city pooled differences under scheme T when each fold's fitting rows were cut to an eighth, a quarter or a half by building group, in rating points; all: the full development fits.}
+  \label{tab:si-x1}
+  \footnotesize
+  \begin{tabular}{@{}llrrrrrrr@{}}
+    \toprule
+    & & \multicolumn{4}{c}{$P_0-G$} & \multicolumn{3}{c}{$P_{0.25}-G$} \\
+    \cmidrule(lr){3-6} \cmidrule(l){7-9}
+    Target & Family & 1/8 & 1/4 & 1/2 & all & 1/8 & 1/4 & 1/2 \\
+    \midrule
+    SAP & Ridge & $-0.041$ & $-0.062$ & $-0.099$ & $-0.110$ & $-0.059$ & $-0.067$ & $-0.080$ \\
+    SAP & Random Forest & ${+}0.051$ & ${+}0.037$ & ${+}0.028$ & ${+}0.021$ & $-0.005$ & $-0.014$ & $-0.004$ \\
+    SAP & XGBoost & ${+}0.066$ & ${+}0.060$ & ${+}0.034$ & ${+}0.017$ & $-0.012$ & $-0.006$ & $-0.006$ \\
+    SAP & CatBoost & ${+}0.109$ & ${+}0.084$ & ${+}0.068$ & ${+}0.035$ & $-0.006$ & $-0.004$ & ${+}0.011$ \\
+    \addlinespace
+    EI & Ridge & ${+}0.002$ & $-0.050$ & $-0.094$ & $-0.106$ & $-0.049$ & $-0.062$ & $-0.074$ \\
+    EI & Random Forest & ${+}0.045$ & ${+}0.025$ & ${+}0.017$ & ${+}0.002$ & $-0.018$ & $-0.020$ & $-0.008$ \\
+    EI & XGBoost & ${+}0.096$ & ${+}0.061$ & ${+}0.045$ & ${+}0.023$ & $-0.009$ & $-0.004$ & $-0.007$ \\
+    EI & CatBoost & ${+}0.161$ & ${+}0.104$ & ${+}0.068$ & ${+}0.028$ & ${+}0.008$ & ${+}0.014$ & $-0.003$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

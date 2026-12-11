@@ -1,0 +1,33 @@
+\begin{tabular}{@{}lllrrlrrl@{}}
+  \toprule
+  & & & \multicolumn{3}{c}{SAP (primary)} & \multicolumn{3}{c}{EI (secondary)} \\
+  \cmidrule(lr){4-6} \cmidrule(l){7-9}
+  & Family & Quantity & Estimate & Bound & Result & Estimate & Bound & Result \\
+  \midrule
+  H1 & Ridge & $P_0 - G$ & $-0.120$ & $-0.097$ & met & $-0.117$ & $-0.096$ & met \\
+  \addlinespace
+  H2 & Random Forest & $P_0 - G$ & $-0.002$ & $-0.025$ & met & $-0.012$ & $-0.037$ & met \\
+   & XGBoost &  & ${+}0.018$ & $-0.001$ & met & $-0.013$ & $-0.040$ & met \\
+   & CatBoost &  & ${+}0.026$ & ${+}0.007$ & met & ${+}0.028$ & $-0.004$ & met \\
+  \addlinespace
+  H3 & Ridge & specialisation & $-0.188$ & $-0.156$ & met & $-0.191$ & $-0.150$ & met \\
+   & Random Forest &  & $-0.155$ & $-0.120$ & met & $-0.244$ & $-0.209$ & met \\
+   & XGBoost &  & $-0.093$ & $-0.063$ & met & $-0.148$ & $-0.106$ & met \\
+   & CatBoost &  & $-0.078$ & $-0.043$ & met & $-0.117$ & $-0.064$ & met \\
+   & Random Forest & quantity & ${+}0.160$ & ${+}0.121$ & met & ${+}0.235$ & ${+}0.197$ & met \\
+   & XGBoost &  & ${+}0.096$ & ${+}0.060$ & met & ${+}0.135$ & ${+}0.096$ & met \\
+   & CatBoost &  & ${+}0.103$ & ${+}0.075$ & met & ${+}0.139$ & ${+}0.106$ & met \\
+  \addlinespace
+  H4 & Ridge & $P_{w^*}$ gap & $-0.001$ & ${+}0.005$ & met & ${+}0.007$ & ${+}0.013$ & met \\
+   & Random Forest &  & $-0.010$ & ${+}0.008$ & met & $-0.012$ & ${+}0.002$ & met \\
+   & XGBoost &  & ${+}0.002$ & ${+}0.016$ & met & $-0.017$ & ${+}0.004$ & met \\
+   & CatBoost &  & $-0.004$ & ${+}0.013$ & met & $-0.018$ & $-0.004$ & met \\
+  \addlinespace
+  H5 & Ridge & $\rho(w^*, \log n_s)$ & $-0.322$ & $-0.085$ & met & $-0.355$ & $-0.184$ & met \\
+   & Random Forest &  & $-0.157$ & ${+}0.141$ & not met & $-0.105$ & ${+}0.011$ & not met \\
+   & XGBoost &  & $-0.045$ & ${+}0.208$ & not met & ${+}0.070$ & ${+}0.163$ & not met \\
+   & CatBoost &  & $-0.212$ & $-0.006$ & met & ${+}0.169$ & ${+}0.250$ & not met \\
+  \addlinespace
+  H6 & primary families & rule AUC & $0.880$ & $0.806$ & met & $0.885$ & $0.796$ & met \\
+  \bottomrule
+\end{tabular}

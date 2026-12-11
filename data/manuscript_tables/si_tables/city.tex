@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Per city, scheme T, over the dwellings in modelled segments: the stock-wide model's MAE and the net difference $\mathrm{MAE}(P_0)-\mathrm{MAE}(G)$, in rating points. Westminster: test partition, read in earlier studies.}
+  \label{tab:si-city}
+  \footnotesize
+  \begin{tabular}{@{}llrrrrr@{}}
+    \toprule
+    Target & City & Ridge & Random Forest & XGBoost & CatBoost & LightGBM \\
+    \midrule
+    SAP & Westminster & 4.099 / $-0.071$ & 3.766 / ${+}0.020$ & 3.534 / ${+}0.003$ & 3.502 / ${+}0.046$ & 3.547 / ${+}0.045$ \\
+    SAP & Bristol & 4.213 / $-0.124$ & 3.771 / ${+}0.018$ & 3.488 / ${+}0.016$ & 3.399 / ${+}0.037$ & 3.470 / ${+}0.016$ \\
+    SAP & Manchester & 3.573 / $-0.166$ & 3.081 / ${+}0.004$ & 2.890 / ${+}0.030$ & 2.892 / ${+}0.021$ & 2.902 / ${+}0.040$ \\
+    SAP & Liverpool & 3.789 / $-0.080$ & 3.475 / $-0.020$ & 3.271 / ${+}0.007$ & 3.185 / ${+}0.053$ & 3.319 / ${+}0.009$ \\
+    SAP & Birmingham & 3.959 / $-0.128$ & 3.630 / ${+}0.005$ & 3.368 / ${+}0.028$ & 3.355 / ${+}0.017$ & 3.386 / ${+}0.068$ \\
+    SAP & Solihull & 3.763 / $-0.081$ & 3.823 / $-0.035$ & 3.437 / $-0.004$ & 3.361 / $-0.026$ & 3.495 / $-0.049$ \\
+    \addlinespace
+    EI & Westminster & 5.352 / $-0.076$ & 4.750 / ${+}0.029$ & 4.444 / ${+}0.051$ & 4.416 / ${+}0.032$ & 4.441 / ${+}0.065$ \\
+    EI & Bristol & 5.011 / $-0.143$ & 4.519 / $-0.059$ & 4.115 / ${+}0.013$ & 4.003 / ${+}0.012$ & 4.067 / ${+}0.050$ \\
+    EI & Manchester & 4.131 / $-0.119$ & 3.489 / ${+}0.033$ & 3.255 / ${+}0.013$ & 3.274 / $-0.038$ & 3.239 / ${+}0.044$ \\
+    EI & Liverpool & 4.297 / $-0.054$ & 3.867 / $-0.035$ & 3.639 / $-0.087$ & 3.509 / ${+}0.098$ & 3.661 / ${+}0.024$ \\
+    EI & Birmingham & 4.564 / $-0.135$ & 4.033 / ${+}0.003$ & 3.696 / ${+}0.013$ & 3.678 / ${+}0.001$ & 3.700 / ${+}0.115$ \\
+    EI & Solihull & 4.434 / $-0.161$ & 4.226 / ${+}0.008$ & 3.911 / $-0.018$ & 3.793 / ${+}0.113$ & 3.924 / ${+}0.043$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

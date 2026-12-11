@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{AUC of the decision rule. Development: each city's cells scored by a rule fitted on the other five cities' development cells (464 cells per target in all). Confirmation: the rule fitted on all development cells, over the 392 confirmation cells, with the 2.5th bootstrap percentile in brackets.}
+  \label{tab:si-rule-auc}
+  \small
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    Held-out city or set & SAP & EI \\
+    \midrule
+    Westminster & $0.794$ & $0.881$ \\
+    Bristol & $0.873$ & $0.899$ \\
+    Manchester & $0.879$ & $0.954$ \\
+    Liverpool & $0.928$ & $0.905$ \\
+    Birmingham & $0.903$ & $0.925$ \\
+    Solihull & $0.849$ & $0.921$ \\
+    \addlinespace
+    pooled, development & $0.857$ & $0.885$ \\
+    \addlinespace
+    five cities, confirmation & $0.880$ ($0.806$) & $0.885$ ($0.796$) \\
+    \bottomrule
+  \end{tabular}
+\end{table}

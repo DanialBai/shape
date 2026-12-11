@@ -1,0 +1,241 @@
+{
+  "created_at_utc": "2026-11-16T09:47:52Z",
+  "delta": 0.05,
+  "primary": {
+    "H1": {
+      "met": true,
+      "ridge": {
+        "estimate": -0.12007172364616325,
+        "high": -0.09726263957545381
+      }
+    },
+    "H2": {
+      "families": {
+        "catboost": {
+          "estimate": 0.026073844505683397,
+          "low": 0.00691863376478633
+        },
+        "random_forest": {
+          "estimate": -0.002258079852639927,
+          "low": -0.024715923578711784
+        },
+        "xgboost": {
+          "estimate": 0.017779059921865237,
+          "low": -0.0014576602576818142
+        }
+      },
+      "met": true
+    },
+    "H3": {
+      "met": true,
+      "quantity": {
+        "catboost": {
+          "estimate": 0.10321170049522577,
+          "low": 0.07457557965116676
+        },
+        "random_forest": {
+          "estimate": 0.16025833690442148,
+          "low": 0.12065344066869138
+        },
+        "xgboost": {
+          "estimate": 0.09576709763504221,
+          "low": 0.06043601775796411
+        }
+      },
+      "specialisation": {
+        "catboost": {
+          "estimate": -0.0783982241076191,
+          "high": -0.04324133175701024
+        },
+        "random_forest": {
+          "estimate": -0.1545031521828868,
+          "high": -0.12012962988657896
+        },
+        "ridge": {
+          "estimate": -0.18816292218023012,
+          "high": -0.15618142528339105
+        },
+        "xgboost": {
+          "estimate": -0.09310653896392651,
+          "high": -0.06314292958755127
+        }
+      }
+    },
+    "H4": {
+      "families": {
+        "catboost": {
+          "estimate": -0.004285801097003716,
+          "high": 0.013233006749334064
+        },
+        "random_forest": {
+          "estimate": -0.010150324165492108,
+          "high": 0.007823024861699265
+        },
+        "ridge": {
+          "estimate": -0.0013105700478237559,
+          "high": 0.004654483708006662
+        },
+        "xgboost": {
+          "estimate": 0.00156488037739555,
+          "high": 0.016294157900506475
+        }
+      },
+      "met": true
+    },
+    "H5": {
+      "families": {
+        "catboost": {
+          "cells": 51,
+          "met": true,
+          "spearman": -0.21177193783295584,
+          "upper_97_5": -0.006160766098333235
+        },
+        "random_forest": {
+          "cells": 51,
+          "met": false,
+          "spearman": -0.15698154230255681,
+          "upper_97_5": 0.14076010381481793
+        },
+        "ridge": {
+          "cells": 51,
+          "met": true,
+          "spearman": -0.32181873427032254,
+          "upper_97_5": -0.08506568176068002
+        },
+        "xgboost": {
+          "cells": 51,
+          "met": false,
+          "spearman": -0.04451067422760649,
+          "upper_97_5": 0.2079743856375246
+        }
+      },
+      "met": false
+    },
+    "H6": {
+      "auc": 0.87995304551976,
+      "cells": 392,
+      "helps_share": 0.4770408163265306,
+      "low_2_5": 0.8057686481230313,
+      "met": true
+    }
+  },
+  "secondary_EI": {
+    "H1": {
+      "met": true,
+      "ridge": {
+        "estimate": -0.11739822831530944,
+        "high": -0.09617013745472092
+      }
+    },
+    "H2": {
+      "families": {
+        "catboost": {
+          "estimate": 0.028136514750194852,
+          "low": -0.00392330876154191
+        },
+        "random_forest": {
+          "estimate": -0.012014479219374596,
+          "low": -0.03685131179419985
+        },
+        "xgboost": {
+          "estimate": -0.012549512832083387,
+          "low": -0.04033840393067031
+        }
+      },
+      "met": true
+    },
+    "H3": {
+      "met": true,
+      "quantity": {
+        "catboost": {
+          "estimate": 0.13931319077957394,
+          "low": 0.10566930143760991
+        },
+        "random_forest": {
+          "estimate": 0.23545793726419406,
+          "low": 0.1969303325860756
+        },
+        "xgboost": {
+          "estimate": 0.1354175530466577,
+          "low": 0.09610090092567021
+        }
+      },
+      "specialisation": {
+        "catboost": {
+          "estimate": -0.1169251690108144,
+          "high": -0.06353428548205996
+        },
+        "random_forest": {
+          "estimate": -0.24376927895142098,
+          "high": -0.20910479519224387
+        },
+        "ridge": {
+          "estimate": -0.19085147974568173,
+          "high": -0.14992090517394527
+        },
+        "xgboost": {
+          "estimate": -0.14779798760424434,
+          "high": -0.10644048512932797
+        }
+      }
+    },
+    "H4": {
+      "families": {
+        "catboost": {
+          "estimate": -0.017608744342859417,
+          "high": -0.00366584477439338
+        },
+        "random_forest": {
+          "estimate": -0.01235089825488389,
+          "high": 0.001850188491722181
+        },
+        "ridge": {
+          "estimate": 0.006783379377447218,
+          "high": 0.01305294642496566
+        },
+        "xgboost": {
+          "estimate": -0.01712024228453579,
+          "high": 0.0035224709344184287
+        }
+      },
+      "met": true
+    },
+    "H5": {
+      "families": {
+        "catboost": {
+          "cells": 51,
+          "met": false,
+          "spearman": 0.16906441186106125,
+          "upper_97_5": 0.2495801520276606
+        },
+        "random_forest": {
+          "cells": 51,
+          "met": false,
+          "spearman": -0.10517291412031908,
+          "upper_97_5": 0.011196872449495871
+        },
+        "ridge": {
+          "cells": 51,
+          "met": true,
+          "spearman": -0.3551754294829659,
+          "upper_97_5": -0.18372123640287447
+        },
+        "xgboost": {
+          "cells": 51,
+          "met": false,
+          "spearman": 0.06986243680034396,
+          "upper_97_5": 0.16259789614339193
+        }
+      },
+      "met": false
+    },
+    "H6": {
+      "auc": 0.8846214017521903,
+      "cells": 392,
+      "helps_share": 0.47959183673469385,
+      "low_2_5": 0.7955539242243148,
+      "met": true
+    }
+  },
+  "westminster": "previously read secondary set: descriptive terms only, in pooled_terms.csv (pool 'westminster')"
+}

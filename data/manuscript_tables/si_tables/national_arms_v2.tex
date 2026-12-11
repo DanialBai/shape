@@ -1,0 +1,33 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Coverage and accuracy of every strategy over the 307 authorities with a local model (341,741 test dwellings, 16,920 later rated E to G). Listed E--G counts the later E--G dwellings among the 34,043 nominations at 10\% capacity; the share is that count per nomination and the coverage that count per later E--G dwelling. MAE and RMSE are in SAP points over all test dwellings. Separate by type fits each eligible housing type alone, and type weights uses the borrowing weight chosen for each eligible type; other types take the local model.}
+  \label{tab:si-national-arms}
+  \footnotesize
+  \begin{tabular}{@{}llrrrrrr@{}}
+    \toprule
+    Family & Strategy & Listed E--G & Share (\%) & Coverage (\%) & MAE & RMSE & $R^2$ \\
+    \midrule
+    -- & Earlier rating & 7,618 & 22.4 & 45.0 & 8.647 & 12.477 & $-0.992$ \\
+    \addlinespace
+    Ridge & Local model & 7,951 & 23.4 & 47.0 & 5.216 & 7.468 & ${+}0.287$ \\
+     & Separate by type & 7,949 & 23.3 & 47.0 & 5.215 & 7.474 & ${+}0.285$ \\
+     & Type weights & 7,972 & 23.4 & 47.1 & 5.202 & 7.456 & ${+}0.289$ \\
+     & Shared model & 8,398 & 24.7 & 49.6 & 5.030 & 7.275 & ${+}0.323$ \\
+    \addlinespace
+    Random Forest & Local model & 7,609 & 22.4 & 45.0 & 5.237 & 7.586 & ${+}0.264$ \\
+     & Separate by type & 7,570 & 22.2 & 44.7 & 5.240 & 7.593 & ${+}0.262$ \\
+     & Type weights & 7,641 & 22.4 & 45.2 & 5.230 & 7.580 & ${+}0.265$ \\
+     & Shared model & 8,539 & 25.1 & 50.5 & 4.993 & 7.291 & ${+}0.320$ \\
+    \addlinespace
+    XGBoost & Local model & 7,993 & 23.5 & 47.2 & 5.147 & 7.474 & ${+}0.285$ \\
+     & Separate by type & 7,964 & 23.4 & 47.1 & 5.158 & 7.486 & ${+}0.283$ \\
+     & Type weights & 7,976 & 23.4 & 47.1 & 5.143 & 7.469 & ${+}0.286$ \\
+     & Shared model & 8,825 & 25.9 & 52.2 & 4.866 & 7.137 & ${+}0.348$ \\
+    \addlinespace
+    CatBoost & Local model & 8,170 & 24.0 & 48.3 & 5.124 & 7.407 & ${+}0.298$ \\
+     & Separate by type & 8,113 & 23.8 & 47.9 & 5.127 & 7.412 & ${+}0.297$ \\
+     & Type weights & 8,142 & 23.9 & 48.1 & 5.124 & 7.409 & ${+}0.298$ \\
+     & Shared model & 8,899 & 26.1 & 52.6 & 4.836 & 7.110 & ${+}0.353$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

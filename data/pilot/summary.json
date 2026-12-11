@@ -1,0 +1,12 @@
+{
+  "files": {
+    "accuracy.csv": "3e3c138c6114cc7ae59504d7cd3795e0d2f3665dba0d480702642990c441c54a",
+    "external_rule.csv": "68459a4f61a84b131bbad15b5b9f712dcfb12d780747ee28339d41c6163795a4",
+    "paired_comparisons.csv": "ab466935fa14825b5c35eb44ac8dbacd5d035c7fa80adf9353e8ded71555ca9c",
+    "screening.csv": "34dbcadc327e82cd7a706215469499ba1068ab84f160e47904df9842d861976a"
+  },
+  "freeze_sha256": "9426ffd620685e60e83a7dbe389932b347ebe5a7434a5db08ca3323fbcb7cdde",
+  "rule_auc_descriptive": 0.6333333333333333,
+  "rule_cells": 16,
+  "rule_cells_helped": 10
+}

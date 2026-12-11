@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{CatBoost's net difference minus XGBoost's, on the same dwellings and bootstrap replicates, in rating points with 95\% bounds; a negative value means that separate models helped CatBoost more.}
+  \label{tab:si-pair}
+  \footnotesize
+  \begin{tabular}{@{}lllrrrrr@{}}
+    \toprule
+    Pool & Target & Scheme & Est. & Low & High & CatBoost net & XGBoost net \\
+    \midrule
+    five cities & SAP & T & ${+}0.008$ & $-0.020$ & ${+}0.038$ & ${+}0.026$ & ${+}0.018$ \\
+    five cities & SAP & A & ${+}0.033$ & ${+}0.002$ & ${+}0.065$ & ${+}0.071$ & ${+}0.038$ \\
+    five cities & SAP & TA & ${+}0.039$ & $-0.000$ & ${+}0.081$ & ${+}0.080$ & ${+}0.040$ \\
+    five cities & SAP & F & $-0.008$ & $-0.045$ & ${+}0.028$ & $-0.004$ & ${+}0.004$ \\
+    \addlinespace
+    five cities & EI & T & ${+}0.041$ & $-0.003$ & ${+}0.096$ & ${+}0.028$ & $-0.013$ \\
+    five cities & EI & A & ${+}0.030$ & $-0.012$ & ${+}0.080$ & ${+}0.066$ & ${+}0.035$ \\
+    five cities & EI & TA & ${+}0.038$ & $-0.008$ & ${+}0.086$ & ${+}0.053$ & ${+}0.014$ \\
+    five cities & EI & F & $-0.002$ & $-0.031$ & ${+}0.027$ & $-0.024$ & $-0.022$ \\
+    \addlinespace
+    Westminster & SAP & T & ${+}0.043$ & ${+}0.018$ & ${+}0.070$ & ${+}0.046$ & ${+}0.003$ \\
+    Westminster & SAP & A & ${+}0.014$ & $-0.024$ & ${+}0.049$ & ${+}0.052$ & ${+}0.038$ \\
+    Westminster & SAP & TA & ${+}0.015$ & $-0.025$ & ${+}0.056$ & ${+}0.061$ & ${+}0.046$ \\
+    Westminster & SAP & F & $-0.001$ & $-0.032$ & ${+}0.030$ & $-0.009$ & $-0.008$ \\
+    \addlinespace
+    Westminster & EI & T & $-0.019$ & $-0.065$ & ${+}0.018$ & ${+}0.032$ & ${+}0.051$ \\
+    Westminster & EI & A & ${+}0.028$ & $-0.032$ & ${+}0.098$ & ${+}0.045$ & ${+}0.017$ \\
+    Westminster & EI & TA & $-0.012$ & $-0.079$ & ${+}0.055$ & ${+}0.029$ & ${+}0.041$ \\
+    Westminster & EI & F & $-0.057$ & $-0.104$ & $-0.010$ & $-0.037$ & ${+}0.020$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

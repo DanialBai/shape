@@ -1,0 +1,81 @@
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lllrrrrrr@{}}
+\caption{Pooled MAE differences under scheme TA (property type by period), in rating points, with 95\% building-group bootstrap bounds, over the dwellings in modelled segments. Negative values favour the first arm. $P_1-G$ equals the tuning term and is not repeated; the gap is $\mathrm{MAE}(P_{w^*})-\min\{\mathrm{MAE}(P_0),\mathrm{MAE}(G)\}$.}\label{tab:si-terms-ta}\\
+\toprule
+& & & \multicolumn{3}{c}{Five-city pool} & \multicolumn{3}{c}{Westminster test} \\
+\cmidrule(lr){4-6} \cmidrule(l){7-9}
+Target & Family & Term & Est. & Low & High & Est. & Low & High \\
+\midrule
+\endfirsthead
+\multicolumn{9}{@{}l}{Table \thetable{} (continued)}\\
+\toprule
+& & & \multicolumn{3}{c}{Five-city pool} & \multicolumn{3}{c}{Westminster test} \\
+\cmidrule(lr){4-6} \cmidrule(l){7-9}
+Target & Family & Term & Est. & Low & High & Est. & Low & High \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+SAP & Ridge & $P_0-G$ (net) & $-0.343$ & $-0.378$ & $-0.306$ & $-0.226$ & $-0.273$ & $-0.177$ \\
+SAP & Ridge & tuning ($P_1-G$) & $-0.004$ & $-0.014$ & ${+}0.003$ & $-0.002$ & $-0.006$ & ${+}0.002$ \\
+SAP & Ridge & quantity ($N-P_1$) & ${+}0.220$ & ${+}0.167$ & ${+}0.279$ & ${+}0.164$ & ${+}0.105$ & ${+}0.227$ \\
+SAP & Ridge & specialisation ($P_0-N$) & $-0.559$ & $-0.629$ & $-0.499$ & $-0.387$ & $-0.459$ & $-0.320$ \\
+SAP & Ridge & $N-G$ & ${+}0.216$ & ${+}0.164$ & ${+}0.275$ & ${+}0.162$ & ${+}0.103$ & ${+}0.224$ \\
+\addlinespace
+SAP & Random Forest & $P_0-G$ (net) & ${+}0.038$ & ${+}0.002$ & ${+}0.068$ & ${+}0.010$ & $-0.033$ & ${+}0.051$ \\
+SAP & Random Forest & tuning ($P_1-G$) & $-0.009$ & $-0.017$ & $-0.001$ & ${+}0.009$ & $-0.005$ & ${+}0.024$ \\
+SAP & Random Forest & quantity ($N-P_1$) & ${+}0.516$ & ${+}0.461$ & ${+}0.568$ & ${+}0.429$ & ${+}0.317$ & ${+}0.543$ \\
+SAP & Random Forest & specialisation ($P_0-N$) & $-0.469$ & $-0.520$ & $-0.420$ & $-0.428$ & $-0.550$ & $-0.309$ \\
+SAP & Random Forest & $N-G$ & ${+}0.507$ & ${+}0.449$ & ${+}0.559$ & ${+}0.438$ & ${+}0.324$ & ${+}0.548$ \\
+\addlinespace
+SAP & XGBoost & $P_0-G$ (net) & ${+}0.040$ & ${+}0.009$ & ${+}0.071$ & ${+}0.046$ & ${+}0.011$ & ${+}0.081$ \\
+SAP & XGBoost & tuning ($P_1-G$) & ${+}0.030$ & ${+}0.017$ & ${+}0.043$ & ${+}0.026$ & ${+}0.015$ & ${+}0.037$ \\
+SAP & XGBoost & quantity ($N-P_1$) & ${+}0.333$ & ${+}0.295$ & ${+}0.370$ & ${+}0.342$ & ${+}0.279$ & ${+}0.407$ \\
+SAP & XGBoost & specialisation ($P_0-N$) & $-0.322$ & $-0.365$ & $-0.277$ & $-0.323$ & $-0.393$ & $-0.254$ \\
+SAP & XGBoost & $N-G$ & ${+}0.362$ & ${+}0.319$ & ${+}0.404$ & ${+}0.368$ & ${+}0.303$ & ${+}0.436$ \\
+\addlinespace
+SAP & CatBoost & $P_0-G$ (net) & ${+}0.080$ & ${+}0.051$ & ${+}0.110$ & ${+}0.061$ & ${+}0.027$ & ${+}0.091$ \\
+SAP & CatBoost & tuning ($P_1-G$) & ${+}0.022$ & ${+}0.008$ & ${+}0.036$ & ${+}0.029$ & ${+}0.015$ & ${+}0.044$ \\
+SAP & CatBoost & quantity ($N-P_1$) & ${+}0.357$ & ${+}0.301$ & ${+}0.423$ & ${+}0.264$ & ${+}0.220$ & ${+}0.312$ \\
+SAP & CatBoost & specialisation ($P_0-N$) & $-0.300$ & $-0.371$ & $-0.233$ & $-0.232$ & $-0.284$ & $-0.182$ \\
+SAP & CatBoost & $N-G$ & ${+}0.380$ & ${+}0.319$ & ${+}0.449$ & ${+}0.292$ & ${+}0.241$ & ${+}0.344$ \\
+\addlinespace
+SAP & LightGBM & $P_0-G$ (net) & ${+}0.110$ & ${+}0.070$ & ${+}0.145$ & ${+}0.084$ & ${+}0.045$ & ${+}0.121$ \\
+SAP & LightGBM & tuning ($P_1-G$) & ${+}0.015$ & ${+}0.001$ & ${+}0.026$ & ${+}0.015$ & $-0.004$ & ${+}0.036$ \\
+SAP & LightGBM & quantity ($N-P_1$) & ${+}0.425$ & ${+}0.371$ & ${+}0.478$ & ${+}0.400$ & ${+}0.328$ & ${+}0.467$ \\
+SAP & LightGBM & specialisation ($P_0-N$) & $-0.330$ & $-0.376$ & $-0.282$ & $-0.330$ & $-0.399$ & $-0.260$ \\
+SAP & LightGBM & $N-G$ & ${+}0.439$ & ${+}0.380$ & ${+}0.495$ & ${+}0.415$ & ${+}0.342$ & ${+}0.483$ \\
+\addlinespace
+EI & Ridge & $P_0-G$ (net) & $-0.294$ & $-0.329$ & $-0.256$ & $-0.245$ & $-0.301$ & $-0.186$ \\
+EI & Ridge & tuning ($P_1-G$) & $-0.001$ & $-0.014$ & ${+}0.010$ & $-0.002$ & $-0.008$ & ${+}0.002$ \\
+EI & Ridge & quantity ($N-P_1$) & ${+}0.153$ & ${+}0.097$ & ${+}0.206$ & ${+}0.156$ & ${+}0.103$ & ${+}0.208$ \\
+EI & Ridge & specialisation ($P_0-N$) & $-0.446$ & $-0.507$ & $-0.380$ & $-0.399$ & $-0.475$ & $-0.329$ \\
+EI & Ridge & $N-G$ & ${+}0.152$ & ${+}0.099$ & ${+}0.204$ & ${+}0.154$ & ${+}0.102$ & ${+}0.206$ \\
+\addlinespace
+EI & Random Forest & $P_0-G$ (net) & ${+}0.036$ & $-0.006$ & ${+}0.077$ & $-0.039$ & $-0.264$ & ${+}0.088$ \\
+EI & Random Forest & tuning ($P_1-G$) & $-0.006$ & $-0.015$ & ${+}0.001$ & $-0.020$ & $-0.036$ & $-0.005$ \\
+EI & Random Forest & quantity ($N-P_1$) & ${+}0.677$ & ${+}0.610$ & ${+}0.748$ & ${+}0.439$ & ${+}0.139$ & ${+}0.660$ \\
+EI & Random Forest & specialisation ($P_0-N$) & $-0.635$ & $-0.706$ & $-0.564$ & $-0.458$ & $-0.616$ & $-0.320$ \\
+EI & Random Forest & $N-G$ & ${+}0.671$ & ${+}0.604$ & ${+}0.740$ & ${+}0.419$ & ${+}0.115$ & ${+}0.639$ \\
+\addlinespace
+EI & XGBoost & $P_0-G$ (net) & ${+}0.014$ & $-0.021$ & ${+}0.048$ & ${+}0.041$ & $-0.028$ & ${+}0.097$ \\
+EI & XGBoost & tuning ($P_1-G$) & ${+}0.010$ & $-0.019$ & ${+}0.031$ & ${+}0.053$ & ${+}0.035$ & ${+}0.073$ \\
+EI & XGBoost & quantity ($N-P_1$) & ${+}0.438$ & ${+}0.380$ & ${+}0.504$ & ${+}0.294$ & ${+}0.094$ & ${+}0.434$ \\
+EI & XGBoost & specialisation ($P_0-N$) & $-0.434$ & $-0.504$ & $-0.364$ & $-0.307$ & $-0.426$ & $-0.158$ \\
+EI & XGBoost & $N-G$ & ${+}0.448$ & ${+}0.378$ & ${+}0.523$ & ${+}0.347$ & ${+}0.142$ & ${+}0.491$ \\
+\addlinespace
+EI & CatBoost & $P_0-G$ (net) & ${+}0.053$ & ${+}0.020$ & ${+}0.089$ & ${+}0.029$ & $-0.012$ & ${+}0.069$ \\
+EI & CatBoost & tuning ($P_1-G$) & ${+}0.024$ & ${+}0.007$ & ${+}0.041$ & ${+}0.033$ & ${+}0.021$ & ${+}0.045$ \\
+EI & CatBoost & quantity ($N-P_1$) & ${+}0.436$ & ${+}0.366$ & ${+}0.526$ & ${+}0.388$ & ${+}0.218$ & ${+}0.530$ \\
+EI & CatBoost & specialisation ($P_0-N$) & $-0.407$ & $-0.496$ & $-0.326$ & $-0.392$ & $-0.535$ & $-0.224$ \\
+EI & CatBoost & $N-G$ & ${+}0.460$ & ${+}0.385$ & ${+}0.551$ & ${+}0.421$ & ${+}0.247$ & ${+}0.567$ \\
+\addlinespace
+EI & LightGBM & $P_0-G$ (net) & ${+}0.147$ & ${+}0.105$ & ${+}0.195$ & ${+}0.105$ & ${+}0.039$ & ${+}0.159$ \\
+EI & LightGBM & tuning ($P_1-G$) & $-0.002$ & $-0.024$ & ${+}0.016$ & ${+}0.034$ & ${+}0.018$ & ${+}0.050$ \\
+EI & LightGBM & quantity ($N-P_1$) & ${+}0.546$ & ${+}0.498$ & ${+}0.596$ & ${+}0.389$ & ${+}0.212$ & ${+}0.520$ \\
+EI & LightGBM & specialisation ($P_0-N$) & $-0.397$ & $-0.463$ & $-0.322$ & $-0.318$ & $-0.438$ & $-0.176$ \\
+EI & LightGBM & $N-G$ & ${+}0.544$ & ${+}0.489$ & ${+}0.601$ & ${+}0.423$ & ${+}0.241$ & ${+}0.557$ \\
+\end{longtable}
+\endgroup

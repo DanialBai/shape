@@ -1,0 +1,35 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Number of segments, over the six cities, whose weight $w^*_s$ chosen on development data took each value (17 segments under T and 34 under A per family and target).}
+  \label{tab:si-w-star}
+  \footnotesize
+  \begin{tabular}{@{}lllrrrrr@{}}
+    \toprule
+    Target & Scheme & Family & $w=0$ & $0.1$ & $0.25$ & $0.5$ & $1$ \\
+    \midrule
+    SAP & T & Ridge & 9 & 8 & 0 & 0 & 0 \\
+    SAP & T & Random Forest & 1 & 8 & 4 & 2 & 2 \\
+    SAP & T & XGBoost & 1 & 7 & 5 & 2 & 2 \\
+    SAP & T & CatBoost & 0 & 6 & 6 & 5 & 0 \\
+    SAP & T & LightGBM & 0 & 2 & 10 & 4 & 1 \\
+    \addlinespace
+    SAP & A & Ridge & 27 & -- & 7 & -- & 0 \\
+    SAP & A & Random Forest & 7 & -- & 17 & -- & 10 \\
+    SAP & A & XGBoost & 4 & -- & 22 & -- & 8 \\
+    SAP & A & CatBoost & 4 & -- & 19 & -- & 11 \\
+    SAP & A & LightGBM & 3 & -- & 20 & -- & 11 \\
+    \addlinespace
+    EI & T & Ridge & 8 & 9 & 0 & 0 & 0 \\
+    EI & T & Random Forest & 2 & 9 & 3 & 1 & 2 \\
+    EI & T & XGBoost & 0 & 8 & 7 & 2 & 0 \\
+    EI & T & CatBoost & 1 & 6 & 5 & 5 & 0 \\
+    EI & T & LightGBM & 0 & 7 & 3 & 5 & 2 \\
+    \addlinespace
+    EI & A & Ridge & 27 & -- & 7 & -- & 0 \\
+    EI & A & Random Forest & 6 & -- & 18 & -- & 10 \\
+    EI & A & XGBoost & 5 & -- & 19 & -- & 10 \\
+    EI & A & CatBoost & 4 & -- & 20 & -- & 10 \\
+    EI & A & LightGBM & 1 & -- & 20 & -- & 13 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

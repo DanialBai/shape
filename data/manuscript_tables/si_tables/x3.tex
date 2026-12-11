@@ -1,0 +1,73 @@
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lllrrrrr@{}}
+\caption{Exploratory analysis X3 (development data): each city's own model, its partially pooled model ($w=0.25$) and a size-matched model fitted on all six cities, each minus the model fitted to all six cities, over the city's out-of-fold predictions, in rating points. Each city contributed at most 20,000 dwellings.}\label{tab:si-x3}\\
+\toprule
+Target & Family & City & Dwellings & MAE, six-city model & Own city & $P_{0.25}$ & $N$ \\
+\midrule
+\endfirsthead
+\multicolumn{8}{@{}l}{Table \thetable{} (continued)}\\
+\toprule
+Target & Family & City & Dwellings & MAE, six-city model & Own city & $P_{0.25}$ & $N$ \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+SAP & Ridge & Westminster & 20,000 & $4.398$ & $-0.235$ & $-0.121$ & ${+}0.077$ \\
+SAP & Ridge & Bristol & 20,000 & $4.314$ & $-0.012$ & $-0.040$ & ${+}0.063$ \\
+SAP & Ridge & Manchester & 20,000 & $3.808$ & $-0.005$ & $-0.024$ & ${+}0.106$ \\
+SAP & Ridge & Liverpool & 20,000 & $3.917$ & $-0.031$ & $-0.055$ & ${+}0.086$ \\
+SAP & Ridge & Birmingham & 20,000 & $4.073$ & ${+}0.043$ & ${+}0.017$ & ${+}0.151$ \\
+SAP & Ridge & Solihull & 20,000 & $3.872$ & $-0.013$ & $-0.042$ & ${+}0.112$ \\
+\addlinespace
+SAP & Random Forest & Westminster & 20,000 & $4.072$ & ${+}0.019$ & $-0.009$ & ${+}0.384$ \\
+SAP & Random Forest & Bristol & 20,000 & $3.968$ & ${+}0.251$ & ${+}0.020$ & ${+}0.452$ \\
+SAP & Random Forest & Manchester & 20,000 & $3.259$ & ${+}0.180$ & ${+}0.022$ & ${+}0.332$ \\
+SAP & Random Forest & Liverpool & 20,000 & $3.594$ & ${+}0.143$ & ${+}0.009$ & ${+}0.405$ \\
+SAP & Random Forest & Birmingham & 20,000 & $3.783$ & ${+}0.263$ & ${+}0.009$ & ${+}0.355$ \\
+SAP & Random Forest & Solihull & 20,000 & $3.573$ & ${+}0.281$ & ${+}0.021$ & ${+}0.368$ \\
+\addlinespace
+SAP & XGBoost & Westminster & 20,000 & $3.751$ & ${+}0.061$ & $-0.018$ & ${+}0.315$ \\
+SAP & XGBoost & Bristol & 20,000 & $3.661$ & ${+}0.176$ & $-0.000$ & ${+}0.254$ \\
+SAP & XGBoost & Manchester & 20,000 & $3.064$ & ${+}0.175$ & ${+}0.007$ & ${+}0.307$ \\
+SAP & XGBoost & Liverpool & 20,000 & $3.327$ & ${+}0.077$ & ${+}0.013$ & ${+}0.301$ \\
+SAP & XGBoost & Birmingham & 20,000 & $3.480$ & ${+}0.244$ & ${+}0.011$ & ${+}0.310$ \\
+SAP & XGBoost & Solihull & 20,000 & $3.326$ & ${+}0.103$ & $-0.032$ & ${+}0.232$ \\
+\addlinespace
+SAP & CatBoost & Westminster & 20,000 & $3.647$ & ${+}0.068$ & ${+}0.002$ & ${+}0.364$ \\
+SAP & CatBoost & Bristol & 20,000 & $3.581$ & ${+}0.159$ & $-0.012$ & ${+}0.275$ \\
+SAP & CatBoost & Manchester & 20,000 & $3.113$ & ${+}0.136$ & $-0.011$ & ${+}0.222$ \\
+SAP & CatBoost & Liverpool & 20,000 & $3.296$ & ${+}0.075$ & $-0.028$ & ${+}0.237$ \\
+SAP & CatBoost & Birmingham & 20,000 & $3.360$ & ${+}0.315$ & ${+}0.024$ & ${+}0.324$ \\
+SAP & CatBoost & Solihull & 20,000 & $3.257$ & ${+}0.104$ & $-0.002$ & ${+}0.249$ \\
+\addlinespace
+EI & Ridge & Westminster & 20,000 & $5.625$ & $-0.126$ & $-0.106$ & ${+}0.162$ \\
+EI & Ridge & Bristol & 20,000 & $5.094$ & ${+}0.037$ & $-0.039$ & ${+}0.079$ \\
+EI & Ridge & Manchester & 20,000 & $4.237$ & $-0.046$ & $-0.040$ & ${+}0.075$ \\
+EI & Ridge & Liverpool & 20,000 & $4.425$ & $-0.079$ & $-0.053$ & ${+}0.119$ \\
+EI & Ridge & Birmingham & 20,000 & $4.706$ & ${+}0.026$ & ${+}0.017$ & ${+}0.125$ \\
+EI & Ridge & Solihull & 20,000 & $4.503$ & ${+}0.015$ & $-0.054$ & ${+}0.129$ \\
+\addlinespace
+EI & Random Forest & Westminster & 20,000 & $5.196$ & ${+}0.023$ & $-0.006$ & ${+}0.412$ \\
+EI & Random Forest & Bristol & 20,000 & $4.667$ & ${+}0.362$ & $-0.022$ & ${+}0.503$ \\
+EI & Random Forest & Manchester & 20,000 & $3.649$ & ${+}0.275$ & $-0.003$ & ${+}0.448$ \\
+EI & Random Forest & Liverpool & 20,000 & $4.061$ & ${+}0.137$ & $-0.091$ & ${+}0.374$ \\
+EI & Random Forest & Birmingham & 20,000 & $4.287$ & ${+}0.273$ & $-0.064$ & ${+}0.477$ \\
+EI & Random Forest & Solihull & 20,000 & $4.144$ & ${+}0.241$ & $-0.013$ & ${+}0.498$ \\
+\addlinespace
+EI & XGBoost & Westminster & 20,000 & $4.690$ & ${+}0.134$ & $-0.006$ & ${+}0.400$ \\
+EI & XGBoost & Bristol & 20,000 & $4.228$ & ${+}0.186$ & $-0.030$ & ${+}0.315$ \\
+EI & XGBoost & Manchester & 20,000 & $3.324$ & ${+}0.198$ & ${+}0.019$ & ${+}0.343$ \\
+EI & XGBoost & Liverpool & 20,000 & $3.637$ & ${+}0.151$ & ${+}0.039$ & ${+}0.346$ \\
+EI & XGBoost & Birmingham & 20,000 & $3.823$ & ${+}0.248$ & ${+}0.165$ & ${+}0.355$ \\
+EI & XGBoost & Solihull & 20,000 & $3.763$ & ${+}0.155$ & $-0.020$ & ${+}0.303$ \\
+\addlinespace
+EI & CatBoost & Westminster & 20,000 & $4.599$ & ${+}0.158$ & ${+}0.009$ & ${+}0.496$ \\
+EI & CatBoost & Bristol & 20,000 & $4.153$ & ${+}0.187$ & $-0.014$ & ${+}0.307$ \\
+EI & CatBoost & Manchester & 20,000 & $3.345$ & ${+}0.206$ & $-0.043$ & ${+}0.267$ \\
+EI & CatBoost & Liverpool & 20,000 & $3.612$ & ${+}0.180$ & $-0.009$ & ${+}0.220$ \\
+EI & CatBoost & Birmingham & 20,000 & $3.666$ & ${+}0.353$ & ${+}0.009$ & ${+}0.384$ \\
+EI & CatBoost & Solihull & 20,000 & $3.673$ & ${+}0.185$ & $-0.007$ & ${+}0.313$ \\
+\end{longtable}
+\endgroup

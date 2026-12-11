@@ -1,0 +1,38 @@
+{
+  "national_freeze_utc": "2026-11-22T18:26:09.535467+00:00",
+  "six_city_freeze_utc": "2026-11-16T06:11:42Z",
+  "study_freeze_sha256": {
+    "national": "c997f4ac26e0455e738e868be1797bacda279e0e2e2936bae33bd347db7687e1",
+    "six_city": "ae4ccb131617d7c000fdfaae32c5e081ac092441dd9e4645498119242b4aa1b4"
+  },
+  "frozen_code_sha256": {
+    "src/property_energy/national_validation/evaluation.py": "40abee02eceae59ddf93f5fa6e1e029a62b9c2eed86ce36736adeca3066c3cbe",
+    "src/property_energy/modeling/paper4_analysis.py": "173c257a7a2e544ae107fff93b396be55bca64be6954fc6cb4d34d57186088e5",
+    "src/property_energy/modeling/paper4_confirm.py": "f4b24bef9afedce75864949c2a03d63a5ca3335d4c948063d85a45e9c8865fe5",
+    "src/property_energy/modeling/paper4_design.py": "fde767bc56227e47abb95e4dae5b9603662603addfd4a64be1076fbfbba0f2d9",
+    "src/property_energy/modeling/paper4_develop.py": "374e9d82fd1703b201865c61df961f836046a7a8b801474913eb51ebfcd55ee1",
+    "src/property_energy/modeling/paper4_dispatch.py": "cda5886fd59b0c44556112f93d2f02f185604acefbe35f045306cba4b1f73da9",
+    "src/property_energy/modeling/paper4_learned.py": "96b1f0bc64d390fafe901b277739df4467403d8d216461a7d8b5187d280a151b",
+    "src/property_energy/modeling/paper4_runner.py": "cff0d0240d3a83728ef433018be2b7815562af436c65b4f484fe98b5eb50eb7e",
+    "src/property_energy/modeling/paper4_training.py": "d426ab2ef1d825726f6f02ee39ae6938cde6f45bb48004423fa929a0e3e5bce2"
+  },
+  "original_study_document_sha256": {
+    "2026-11-14-paper4-segment-pooling-registration.md": "ffd8745239ced1e6bbb7f3561c28a979afb67e1de2cea7a6476774ed608775cd",
+    "2026-11-16-paper4-within-family-auc.md": "e3b86d8e1b8463fc73f1860b20c5e99e9cc687b3d62c17983aae0089121adbad",
+    "2026-11-19-paper4-two-authority-external-validation.md": "510e2ab9f024d9b1a28237ec5f12588084860e8864943bcab7529cb261516a4f",
+    "2026-11-21-paper4-national-census-registration.md": "e79b62b475ebf1551c0036c7f54859b25761cbc2deeab7922571b9fe62111679",
+    "2026-11-21-paper4-national-execution.md": "2da42776d5e4faeeed8aac6ac24c314d70c9354fd1641c1f82953f25a942f396",
+    "2026-12-07-paper4-national-urban-rural.md": "cc4945a377479ea5bd366d45ef82599201be40ca46cb698c93234ac6ff8b7b6c",
+    "2026-12-10-paper4-review-list-turnover.md": "e1b410e71318e01bd8c38c1c515a9d5ade048b199e3ceef85897b94a8f656fba"
+  },
+  "create_six_city_original_sha256": {
+    "src/property_energy/modeling/paper4_runner.py": "fc61028ce35d9880ee658eff06ad67e731624b6fdcfaa55b62b171bd6639c394",
+    "src/property_energy/modeling/paper4_dispatch.py": "e686916cc2c5c126f49d4731b73594ec4340922ac4be92aaa7c2f694a5ae4246",
+    "scripts/run_paper4_segment_pooling.py": "a80e82c8995723f4f6f064939df11bb6d3bb826acb18c6ef09389f6540ac5422"
+  },
+  "create_six_city_release_sha256": {
+    "src/property_energy/modeling/paper4_runner.py": "fc61028ce35d9880ee658eff06ad67e731624b6fdcfaa55b62b171bd6639c394",
+    "src/property_energy/modeling/paper4_dispatch.py": "e686916cc2c5c126f49d4731b73594ec4340922ac4be92aaa7c2f694a5ae4246",
+    "scripts/run_paper4_segment_pooling.py": "aa252902eb72d9711d6794d82ecdb7644b0cc498dd601c243db4872343dda7e5"
+  }
+}

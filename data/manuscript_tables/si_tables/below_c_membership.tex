@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+  \centering
+  \small
+  \caption{Dwellings predicted below band C by stock-wide and property-type CatBoost. Entered and left are relative to stock-wide membership. Changed is their sum. The five-city total includes every fallback dwelling.}
+  \label{tab:si-band-turnover}
+  \begin{tabular}{@{}llrrrrr@{}}
+    \toprule
+    Authority & Type strategy & Stock-wide & By type & Entered & Left & Changed \\
+    \midrule
+    Bristol & Separate & 5,469 & 5,541 & 168 & 96 & 264 \\
+     & Chosen weight & 5,469 & 5,481 & 93 & 81 & 174 \\
+    \addlinespace
+    Manchester & Separate & 3,866 & 3,925 & 143 & 84 & 227 \\
+     & Chosen weight & 3,866 & 3,854 & 71 & 83 & 154 \\
+    \addlinespace
+    Liverpool & Separate & 4,387 & 4,359 & 113 & 141 & 254 \\
+     & Chosen weight & 4,387 & 4,364 & 83 & 106 & 189 \\
+    \addlinespace
+    Birmingham & Separate & 5,835 & 5,780 & 92 & 147 & 239 \\
+     & Chosen weight & 5,835 & 5,792 & 51 & 94 & 145 \\
+    \addlinespace
+    Solihull & Separate & 2,699 & 2,684 & 66 & 81 & 147 \\
+     & Chosen weight & 2,699 & 2,686 & 35 & 48 & 83 \\
+    \addlinespace
+    Five authorities & Separate & 22,256 & 22,289 & 582 & 549 & 1,131 \\
+     & Chosen weight & 22,256 & 22,177 & 333 & 412 & 745 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Encoding contrast under scheme T, $\mathrm{MAE}(P_0)-\mathrm{MAE}(E)$, in rating points with 95\% bounds, for the four families that encode categories as indicator columns.}
+  \label{tab:si-encoding}
+  \footnotesize
+  \begin{tabular}{@{}lllrrr@{}}
+    \toprule
+    Pool & Target & Family & Est. & Low & High \\
+    \midrule
+    five cities & SAP & Ridge & ${+}0.000$ & $-0.000$ & ${+}0.000$ \\
+    five cities & SAP & Random Forest & $-0.003$ & $-0.006$ & ${+}0.001$ \\
+    five cities & SAP & XGBoost & $-0.008$ & $-0.020$ & ${+}0.005$ \\
+    five cities & SAP & LightGBM & $-0.000$ & $-0.009$ & ${+}0.009$ \\
+    \addlinespace
+    five cities & EI & Ridge & ${+}0.000$ & $-0.000$ & ${+}0.000$ \\
+    five cities & EI & Random Forest & $-0.001$ & $-0.003$ & ${+}0.002$ \\
+    five cities & EI & XGBoost & $-0.001$ & $-0.012$ & ${+}0.009$ \\
+    five cities & EI & LightGBM & ${+}0.002$ & $-0.005$ & ${+}0.009$ \\
+    \addlinespace
+    Westminster & SAP & Ridge & $-0.000$ & $-0.000$ & ${+}0.000$ \\
+    Westminster & SAP & Random Forest & ${+}0.000$ & $-0.002$ & ${+}0.002$ \\
+    Westminster & SAP & XGBoost & $-0.014$ & $-0.028$ & $-0.002$ \\
+    Westminster & SAP & LightGBM & ${+}0.000$ & $-0.003$ & ${+}0.004$ \\
+    \addlinespace
+    Westminster & EI & Ridge & $-0.000$ & $-0.001$ & $-0.000$ \\
+    Westminster & EI & Random Forest & ${+}0.003$ & $-0.001$ & ${+}0.006$ \\
+    Westminster & EI & XGBoost & ${+}0.019$ & ${+}0.001$ & ${+}0.038$ \\
+    Westminster & EI & LightGBM & ${+}0.003$ & $-0.008$ & ${+}0.014$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

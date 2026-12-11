@@ -1,0 +1,13 @@
+city,strategy,dwellings,fallback,stock_below,alternative_below,entered,left,changed
+Bristol,Separate,10000,246,5469,5541,168,96,264
+Bristol,Chosen weight,10000,246,5469,5481,93,81,174
+Manchester,Separate,10000,265,3866,3925,143,84,227
+Manchester,Chosen weight,10000,265,3866,3854,71,83,154
+Liverpool,Separate,10000,70,4387,4359,113,141,254
+Liverpool,Chosen weight,10000,70,4387,4364,83,106,189
+Birmingham,Separate,10000,0,5835,5780,92,147,239
+Birmingham,Chosen weight,10000,0,5835,5792,51,94,145
+Solihull,Separate,4893,427,2699,2684,66,81,147
+Solihull,Chosen weight,4893,427,2699,2686,35,48,83
+Five authorities,Separate,44893,1008,22256,22289,582,549,1131
+Five authorities,Chosen weight,44893,1008,22256,22177,333,412,745

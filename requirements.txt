@@ -1,0 +1,17 @@
+numpy==2.0.1
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.4.2
+catboost==1.2.10
+lightgbm==4.6.0
+xgboost==2.1.4
+pyarrow==20.0.0
+openpyxl==3.1.5
+matplotlib==3.9.4
+PyMuPDF==1.26.5
+shapely==2.0.7
+torch==2.8.0
+transformers==4.57.3
+pytest==8.4.2
+

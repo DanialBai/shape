@@ -1,0 +1,45 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Coverage by the rural urban class of the authority, for CatBoost at 10\% capacity and a later SAP below 55, in the 307 authorities with a local model. Classes are those of the 2021 Rural Urban Classification of local authority districts. The upper part gives the later E--G dwellings listed by each strategy with the coverage in per cent, and the lower part the differences in listed E--G dwellings with 95\% intervals from the paired resamples of the national test. The table was computed after the later ratings had been read and carries no registered verdict.}
+  \label{tab:si-national-urban}
+  \footnotesize
+  \setlength{\tabcolsep}{4.5pt}
+  \begin{tabular}{@{}lrrrrrrrrr@{}}
+    \toprule
+    & & Test & Later & \multicolumn{2}{c}{Earlier rating} & \multicolumn{2}{c}{Local model} & \multicolumn{2}{c}{Shared model} \\
+    \cmidrule(lr){5-6} \cmidrule(lr){7-8} \cmidrule(l){9-10}
+    Class & Auth. & dwellings & below 55 & Listed & Coverage & Listed & Coverage & Listed & Coverage \\
+    \midrule
+    All authorities & 307 & 341,741 & 16,920 & 7,618 & 45.0 & 8,170 & 48.3 & 8,899 & 52.6 \\
+    \addlinespace
+    \multicolumn{10}{@{}l}{Urban or rural} \\
+    \quad Urban & 222 & 262,087 & 9,503 & 4,468 & 47.0 & 4,629 & 48.7 & 5,131 & 54.0 \\
+    \quad Rural & 85 & 79,654 & 7,417 & 3,150 & 42.5 & 3,541 & 47.7 & 3,768 & 50.8 \\
+    \addlinespace
+    \multicolumn{10}{@{}l}{District category} \\
+    \quad Urban & 172 & 218,446 & 7,192 & 3,328 & 46.3 & 3,377 & 47.0 & 3,765 & 52.3 \\
+    \quad Intermediate urban & 50 & 43,641 & 2,311 & 1,140 & 49.3 & 1,252 & 54.2 & 1,366 & 59.1 \\
+    \quad Intermediate rural & 39 & 43,825 & 3,099 & 1,456 & 47.0 & 1,659 & 53.5 & 1,777 & 57.3 \\
+    \quad Majority rural & 46 & 35,829 & 4,318 & 1,694 & 39.2 & 1,882 & 43.6 & 1,991 & 46.1 \\
+    \bottomrule
+  \end{tabular}
+
+  \vspace{6pt}
+  \begin{tabular}{@{}lrlll@{}}
+    \toprule
+    Class & Nomin. & Local $-$ earlier rating & Shared $-$ local & Shared $-$ earlier rating \\
+    \midrule
+    All authorities & 34,043 & ${+}552$ (${+}425$ to ${+}701$) & ${+}729$ (${+}622$ to ${+}824$) & ${+}1{,}281$ (${+}1{,}166$ to ${+}1{,}420$) \\
+    \addlinespace
+    \multicolumn{5}{@{}l}{Urban or rural} \\
+    \quad Urban & 26,113 & ${+}161$ (${+}57$ to ${+}277$) & ${+}502$ (${+}412$ to ${+}576$) & ${+}663$ (${+}560$ to ${+}769$) \\
+    \quad Rural & 7,930 & ${+}391$ (${+}319$ to ${+}471$) & ${+}227$ (${+}173$ to ${+}284$) & ${+}618$ (${+}554$ to ${+}699$) \\
+    \addlinespace
+    \multicolumn{5}{@{}l}{District category} \\
+    \quad Urban & 21,772 & ${+}49$ ($-35$ to ${+}148$) & ${+}388$ (${+}302$ to ${+}452$) & ${+}437$ (${+}350$ to ${+}529$) \\
+    \quad Intermediate urban & 4,341 & ${+}112$ (${+}57$ to ${+}159$) & ${+}114$ (${+}82$ to ${+}159$) & ${+}226$ (${+}181$ to ${+}277$) \\
+    \quad Intermediate rural & 4,365 & ${+}203$ (${+}157$ to ${+}264$) & ${+}118$ (${+}78$ to ${+}155$) & ${+}321$ (${+}273$ to ${+}382$) \\
+    \quad Majority rural & 3,565 & ${+}188$ (${+}133$ to ${+}243$) & ${+}109$ (${+}71$ to ${+}151$) & ${+}297$ (${+}248$ to ${+}350$) \\
+    \bottomrule
+  \end{tabular}
+\end{table}

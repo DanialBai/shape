@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{AUC of the decision rule over the confirmation cells, pooled (the registered H6) and within each family, computed after the confirmation ratings were read. Helped: cells where the separate model was the more accurate. Percentiles: over 1,000 building-group replicates in which each cell's net difference was recomputed.}
+  \label{tab:si-within-family}
+  \footnotesize
+  \begin{tabular}{@{}llrrrrr@{}}
+    \toprule
+    Target & Family & Cells & Helped & AUC & 2.5th & 97.5th \\
+    \midrule
+    SAP & all four & 392 & 187 (47.7\%) & $0.880$ & $0.806$ & $0.873$ \\
+    SAP & Ridge & 98 & 91 (92.9\%) & $0.651$ & $0.444$ & $0.731$ \\
+    SAP & Random Forest & 98 & 36 (36.7\%) & $0.728$ & $0.607$ & $0.780$ \\
+    SAP & XGBoost & 98 & 37 (37.8\%) & $0.814$ & $0.684$ & $0.847$ \\
+    SAP & CatBoost & 98 & 23 (23.5\%) & $0.867$ & $0.715$ & $0.872$ \\
+    \addlinespace
+    EI & all four & 392 & 188 (48.0\%) & $0.885$ & $0.796$ & $0.870$ \\
+    EI & Ridge & 98 & 89 (90.8\%) & $0.498$ & $0.367$ & $0.717$ \\
+    EI & Random Forest & 98 & 34 (34.7\%) & $0.807$ & $0.617$ & $0.802$ \\
+    EI & XGBoost & 98 & 37 (37.8\%) & $0.859$ & $0.692$ & $0.857$ \\
+    EI & CatBoost & 98 & 28 (28.6\%) & $0.881$ & $0.743$ & $0.899$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{The shared model against the local model by the size of the authority's development pool, and against the earlier rating, for CatBoost at 10\% capacity and a later SAP below 55. Listed homes later rated E--G and MAE (SAP points) are given for the first and the second strategy of each comparison, with the difference and its 95\% interval. Only the class of 1,000--3,999 dwellings carries a registered verdict (N3). The three authorities with a development pool below 1,000 dwellings have no local model.}
+  \label{tab:si-national-size}
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lrrrrlrrl@{}}
+    \toprule
+    & & & \multicolumn{3}{c}{Listed E--G homes} & \multicolumn{3}{c}{MAE} \\
+    \cmidrule(lr){4-6} \cmidrule(l){7-9}
+    Development pool & Auth. & Nomin. & First & Second & Difference (95\% interval) & First & Second & Difference (95\% interval) \\
+    \midrule
+    \multicolumn{9}{@{}l}{Shared model $-$ local model} \\
+    1,000--3,999 & 181 & 12,155 & 3,714 & 3,393 & ${+}321$ (${+}259$ to ${+}393$) & 5.059 & 5.430 & $-0.371$ ($-0.389$ to $-0.355$) \\
+    4,000--7,999 & 92 & 12,999 & 2,894 & 2,660 & ${+}234$ (${+}163$ to ${+}283$) & 4.678 & 4.915 & $-0.237$ ($-0.252$ to $-0.223$) \\
+    8,000 and above & 34 & 8,889 & 2,291 & 2,117 & ${+}174$ (${+}122$ to ${+}223$) & 4.764 & 5.010 & $-0.246$ ($-0.266$ to $-0.227$) \\
+    All three classes & 307 & 34,043 & 8,899 & 8,170 & ${+}729$ (${+}622$ to ${+}824$) & 4.836 & 5.124 & $-0.288$ ($-0.297$ to $-0.279$) \\
+    \addlinespace
+    \multicolumn{9}{@{}l}{Shared model $-$ earlier rating} \\
+    Below 1,000 & 3 & 31 & 15 & 13 & ${+}2$ ($-4$ to ${+}4$) & 5.651 & 8.442 & $-2.790$ ($-3.652$ to $-1.903$) \\
+    1,000 and above & 307 & 34,043 & 8,899 & 7,618 & ${+}1{,}281$ (${+}1{,}166$ to ${+}1{,}420$) & 4.836 & 8.647 & $-3.811$ ($-3.842$ to $-3.780$) \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+  \centering
+  \small
+  \caption{Number of final 16-core CatBoost tuning grids and summed fit-minutes by authority. Each pair of columns gives the number of grids and the minutes for one strategy. Both type-specific strategies retain the stock-wide fallback model.}
+  \label{tab:si-fit-cost}
+  \begin{tabular}{@{}lrrrrrr@{}}
+    \toprule
+    & \multicolumn{2}{c}{Stock-wide} & \multicolumn{2}{c}{Separate} & \multicolumn{2}{c}{Chosen weight} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+    Authority & Grids & Min & Grids & Min & Grids & Min \\
+    \midrule
+    Bristol & 1 & 4.85 & 4 & 13.81 & 4 & 16.76 \\
+    Manchester & 1 & 3.92 & 3 & 9.11 & 3 & 13.21 \\
+    Liverpool & 1 & 4.60 & 4 & 9.16 & 4 & 12.89 \\
+    Birmingham & 1 & 3.36 & 5 & 10.28 & 5 & 15.49 \\
+    Solihull & 1 & 1.54 & 3 & 3.55 & 3 & 4.14 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Data roles per city, in dwellings (building groups in brackets). Pool: training and validation dwellings whose building group no earlier analysis had used; its groups exclude the listed number of groups that the companion studies used. Confirmation: the confirmation set (in Westminster the test partition, read in earlier studies). Development: the development pool. Reserve: pool dwellings left unread. Flagged: development-pool dwellings in building groups flagged as development rows for tuning and early stopping. Folds: development-pool dwellings per fold.}
+  \label{tab:si-pools}
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lrrrrrrrr@{}}
+    \toprule
+    City & Pool & Groups & Excluded & Confirmation & Development & Reserve & Flagged & Folds 0 / 1 / 2 \\
+    \midrule
+    Westminster & -- & -- & -- & 15,512 (5,989) & 87,902 (33,940) & -- & 13,401 & 29,613 / 28,834 / 29,455 \\
+    Bristol & 104,450 & 81,757 & 14,587 & 10,000 (7,962) & 87,902 (68,591) & 6,548 & 13,281 & 29,050 / 29,049 / 29,803 \\
+    Manchester & 147,413 & 103,844 & 13,276 & 10,000 (6,899) & 87,902 (62,163) & 49,511 & 13,752 & 29,781 / 29,025 / 29,096 \\
+    Liverpool & 133,119 & 103,045 & 14,510 & 10,000 (7,867) & 87,902 (67,839) & 35,217 & 13,377 & 29,546 / 28,639 / 29,717 \\
+    Birmingham & 272,662 & 213,495 & 14,171 & 10,000 (7,986) & 87,902 (68,024) & 174,760 & 13,872 & 29,837 / 29,168 / 28,897 \\
+    Solihull & 32,626 & 28,889 & 16,771 & 4,893 (4,395) & 27,733 (24,494) & 0 & 4,111 & 9,135 / 9,390 / 9,208 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

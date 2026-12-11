@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Coefficients of the decision rule fitted on all development cells, per standard deviation of each feature, with the mean and standard deviation used to standardise it over the training cells. A positive coefficient raises the predicted probability that the separate model is the more accurate.}
+  \label{tab:si-rule}
+  \small
+  \begin{tabular}{@{}lrrrrrr@{}}
+    \toprule
+    Term & SAP coefficient & Mean & SD & EI coefficient & Mean & SD \\
+    \midrule
+    intercept & $-0.269$ & -- & -- & $-0.536$ & -- & -- \\
+    size, $\log n_s$ & ${+}0.290$ & $8.668$ & $0.878$ & ${+}0.614$ & $8.668$ & $0.878$ \\
+    share, $n_s/n$ & $-0.226$ & $0.200$ & $0.215$ & $-0.415$ & $0.200$ & $0.215$ \\
+    distinctness, $q_s$ & ${+}1.201$ & $0.949$ & $0.055$ & ${+}1.724$ & $0.949$ & $0.055$ \\
+    relative bias, $|b_s|$ & ${+}0.001$ & $0.080$ & $0.071$ & ${+}0.213$ & $0.079$ & $0.076$ \\
+    family: Ridge & ${+}3.120$ & -- & -- & ${+}3.431$ & -- & -- \\
+    family: Random Forest & $-0.669$ & -- & -- & $-1.055$ & -- & -- \\
+    family: XGBoost & $-0.844$ & -- & -- & $-1.241$ & -- & -- \\
+    family: CatBoost & $-1.608$ & -- & -- & $-1.131$ & -- & -- \\
+    training cells (share helped) & 464 (42.9\%) &  &  & 464 (40.5\%) &  &  \\
+    \bottomrule
+  \end{tabular}
+\end{table}

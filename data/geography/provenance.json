@@ -1,0 +1,23 @@
+{
+  "retrieved_utc": "2026-12-07T16:37:20+00:00",
+  "licence": "Open Government Licence v3.0",
+  "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v3.0.",
+  "use": "Joined by authority code to authority-level results; never joined to dwellings, used as a model input or used to filter or weight records",
+  "files": [
+    {
+      "file": "rural_urban_classification.json",
+      "dataset": "Rural Urban Classification (2021) of Local Authority Districts (2024) in EW (Office for National Statistics, Open Geography Portal)",
+      "layer_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD24_RUC21_EW_LU/FeatureServer/0",
+      "query": {
+        "where": "1=1",
+        "outFields": "LAD24CD,LAD24NM,RUC21CD,RUC21NM,Urban_rural_flag",
+        "orderByFields": "LAD24CD",
+        "returnGeometry": "false",
+        "f": "json"
+      },
+      "request_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/LAD24_RUC21_EW_LU/FeatureServer/0/query?where=1%3D1&outFields=LAD24CD%2CLAD24NM%2CRUC21CD%2CRUC21NM%2CUrban_rural_flag&orderByFields=LAD24CD&returnGeometry=false&f=json",
+      "rows": 318,
+      "sha256": "7710194a88684830666367fa3ea5c58872599a355fa5c410f8b426f6e4213acf"
+    }
+  ]
+}

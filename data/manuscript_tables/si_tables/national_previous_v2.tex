@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{The eight authorities whose later ratings earlier studies had read (Westminster, Bristol, Manchester, Liverpool, Birmingham, Solihull, Leeds and Brighton and Hove), for CatBoost at 10\% capacity (3,081 nominations) and a later SAP below 55. They are reported apart and enter no primary estimate. Listed homes later rated E--G are given for the first and the second strategy, with the difference and its 95\% interval; the last column is the difference in MAE (SAP points) with its 95\% interval.}
+  \label{tab:si-national-previous}
+  \footnotesize
+  \begin{tabular}{@{}lrrll@{}}
+    \toprule
+    & \multicolumn{3}{c}{Listed E--G homes} & \\
+    \cmidrule(lr){2-4}
+    Comparison & First & Second & Difference (95\% interval) & Difference in MAE (95\% interval) \\
+    \midrule
+    Local model $-$ earlier rating & 608 & 500 & ${+}108$ (${+}62$ to ${+}159$) & $-4.062$ ($-4.194$ to $-3.941$) \\
+    Type weights $-$ local model & 607 & 608 & $-1$ ($-16$ to ${+}23$) & ${+}0.013$ ($-0.000$ to ${+}0.028$) \\
+    Shared model $-$ local model & 576 & 608 & $-32$ ($-75$ to ${+}15$) & $-0.058$ ($-0.097$ to $-0.018$) \\
+    Shared model $-$ earlier rating & 576 & 500 & ${+}76$ (${+}46$ to ${+}119$) & $-4.120$ ($-4.245$ to $-4.004$) \\
+    \bottomrule
+  \end{tabular}
+\end{table}

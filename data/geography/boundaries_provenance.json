@@ -1,0 +1,24 @@
+{
+  "retrieved_utc": "2026-11-23T10:57:18+00:00",
+  "licence": "Open Government Licence v3.0",
+  "attribution": "Source: Office for National Statistics licensed under the Open Government Licence v3.0. Contains OS data (c) Crown copyright and database right 2025.",
+  "use": "Drawn only and joined by authority code to authority-level aggregates for display; never joined to dwellings, used as a model input or used to filter or weight records",
+  "files": [
+    {
+      "file": "local_authority_districts.geojson",
+      "dataset": "Local Authority Districts (December 2025) Boundaries UK BUC (Office for National Statistics, Open Geography Portal)",
+      "layer_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_DEC_2025_Boundaries_UK_BUC/FeatureServer/0",
+      "query": {
+        "where": "LAD25CD LIKE 'E%' OR LAD25CD LIKE 'W%'",
+        "outFields": "LAD25CD,LAD25NM",
+        "outSR": "27700",
+        "returnGeometry": "true",
+        "f": "geojson"
+      },
+      "request_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_DEC_2025_Boundaries_UK_BUC/FeatureServer/0/query?where=LAD25CD+LIKE+%27E%25%27+OR+LAD25CD+LIKE+%27W%25%27&outFields=LAD25CD%2CLAD25NM&outSR=27700&returnGeometry=true&f=geojson",
+      "feature_count": 318,
+      "codes_equal_study_authorities": true,
+      "sha256": "b338616ce873cbab4419bf1801850f6eb0bd205c08f01a43b7985e9523c6e9fa"
+    }
+  ]
+}
