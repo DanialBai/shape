@@ -1,0 +1,5 @@
+set,family,authorities,shared_mae_lower,interval_below_zero,local_mae_lower,interval_above_zero,median_difference,mean_difference_random_effects,between_authority_sd,share_true_local_advantage_percent,shared_list_covers_more,lists_equal,local_list_covers_more
+307 authorities,catboost,307,280,229,27,5,-0.2978922487,-0.3036188452,0.1988577506,6.340360487,218,36,53
+307 authorities,ridge,307,257,182,50,20,-0.2075870935,-0.2052913596,0.2089290742,16.29049397,188,46,73
+eight reported separately,catboost,8,5,3,3,1,-0.05525207434,-0.04354865468,0.2055819185,41.6119382,5,0,3
+eight reported separately,ridge,8,3,3,5,3,0.1221756294,0.06756513047,0.2621246955,60.17037386,3,0,5

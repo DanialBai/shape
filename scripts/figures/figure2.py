@@ -29,7 +29,7 @@ from property_energy.modeling import paper4_figures as base
 
 from property_energy.modeling import paper4_national_figures as national
 
-STEM = "paper4_national_cohort_v2"
+STEM = "paper4_national_cohort_v3"
 
 WIDTH, HEIGHT = 160.0, 149.5
 
@@ -99,29 +99,21 @@ def heading(fig, x, y, letter, title):
     label(fig, x, y, letter, size=10.1, weight="bold")
     label(fig, x + 5.4, y, title, size=9.05, weight="bold")
 
-def ring(axis, points, size):
-    marks = axis.scatter(*np.asarray(points).T, s=size, facecolor="none", edgecolor=INK,
-                         linewidths=0.7, zorder=8)
-    marks.set_path_effects([pe.Stroke(linewidth=1.75, foreground="white"), pe.Normal()])
-
-def paint_land(axis, areas, colors, outline, missing, rings, *, inset=False):
+def paint_land(axis, areas, colors, outline, missing, *, inset=False):
     national.draw_map(axis, areas, colors, linewidth=0.32 if inset else 0.20)
-    for code in missing.intersection(areas):
+    for code in sorted(missing.intersection(areas), reverse=True):
         axis.add_patch(PathPatch(areas[code]["path"], facecolor=MISSING, edgecolor="#626b71",
                                  lw=0.25, hatch="//////", zorder=3))
     axis.add_patch(patch_from_polygon(outline, facecolor="none", edgecolor="#67757a",
                                       linewidth=0.36 if inset else 0.23, zorder=4))
-    points = [areas[code]["centroid"] for code in rings if code in areas]
-    if points:
-        ring(axis, points, 14 if inset else 10.8)
 
-def map_panel(fig, x, letter, title, areas, london, outlines, colors, missing, rings, swatches, labels):
+def map_panel(fig, x, letter, title, areas, london, outlines, colors, missing, swatches, labels):
     heading(fig, x, 3.6, letter, title)
     map_height = 67.7
     map_width = map_height * np.ptp(national.MAP_X) / np.ptp(national.MAP_Y)
     top = 8.0
     axis = base.axes_mm(fig, x + 9.1, HEIGHT - top - map_height, map_width, map_height)
-    paint_land(axis, areas, colors, outlines[0], missing, rings)
+    paint_land(axis, areas, colors, outlines[0], missing)
     axis.set(xlim=national.MAP_X, ylim=national.MAP_Y)
     x0, y0, x1, y1 = outlines[1].bounds
     pad = (x1 - x0) * 0.045
@@ -132,7 +124,7 @@ def map_panel(fig, x, letter, title, areas, london, outlines, colors, missing, r
     inset_width = 23.5
     inset_height = inset_width * (y1 - y0 + 2 * pad) / (x1 - x0 + 2 * pad)
     inset = base.axes_mm(fig, x + 0.35, HEIGHT - 14.5 - inset_height, inset_width, inset_height)
-    paint_land(inset, london, colors, outlines[1], missing, rings, inset=True)
+    paint_land(inset, london, colors, outlines[1], missing, inset=True)
     inset.set(xlim=(x0 - pad, x1 + pad), ylim=(y0 - pad, y1 + pad))
     label(fig, x + 0.5, 12.2, "Greater London", size=6.8, color=MUTED)
     width = 70.7 / len(labels)
@@ -167,38 +159,35 @@ def timeline(fig, windows):
         rect(fig, x - 0.06, 105.6, 0.12, 1.25, fill="#829097")
         label(fig, x, 109.1, word, size=6.65, color=MUTED, align="center" if date != start else "left")
 
+BAR, BAR_FILL = 36.0, "#7ba0af"
+BLOCKS = (("authorities", "Authorities", 44.0, 93.0), ("test_dwellings", "Test homes", 103.0, 155.8))
+
+
 def count_panel(fig, counts):
-    heading(fig, 3, 116.5, "d", "Test cohort")
+    heading(fig, 3, 116.5, "d", "Authorities and test homes by size of the development pool")
     label(fig, 3.5, 121.5, "Homes in development pool", size=7.05, color=MUTED)
-    groups = [(False, 40, "Primary set"), (True, 101, "Previously studied")]
-    for previous, left, title in groups:
-        label(fig, left, 116.5, title, size=7.65, weight="bold")
-        rule(fig, left, left + 54.8, 118.8)
-        label(fig, left + 21, 121.5, "Authorities", size=6.85, color=MUTED, align="right")
-        label(fig, left + 54.5, 121.5, "Test homes", size=6.85, color=MUTED, align="right")
+    for _, title, _, right in BLOCKS:
+        label(fig, right, 121.5, title, size=6.85, color=MUTED, align="right")
     for i, name in enumerate(national.SIZE_CLASSES):
         y = 125.9 + i * 4.8
         rect(fig, 3.55, y - 1.07, 2.1, 2.14, fill=POOL[i])
         label(fig, 7.4, y, POOL_LABELS[i], size=7.2)
-        for previous, left, _ in groups:
-            row = counts.loc[(name, previous)]
-            for column, x, max_width, right in (("authorities", left, 12.4, left + 21),
-                                                 ("test_dwellings", left + 26.4, 14.0, left + 54.5)):
-                n = int(row[column])
-                if n:
-                    width = max_width * n / counts[column].max()
-                    rect(fig, x, y - 0.85, width, 1.7, fill="#7ba0af" if not previous else "#8a989f")
-                label(fig, right, y, f"{n:,}", size=7.2, align="right")
+        for column, _, left, right in BLOCKS:
+            n = int(counts.at[name, column])
+            rect(fig, left, y - 0.85, BAR * n / counts[column].max(), 1.7, fill=BAR_FILL)
+            label(fig, right, y, f"{n:,}", size=7.2, align="right")
     rule(fig, 3.5, 155.8, 143.8, width=0.55)
     label(fig, 3.5, 146.7, "All sizes", size=7.2, weight="bold")
-    for previous, left, _ in groups:
-        totals = counts.xs(previous, level="previously_read").sum()
-        label(fig, left + 21, 146.7, f"{totals.authorities:,}", size=7.25, weight="bold", align="right")
-        label(fig, left + 54.5, 146.7, f"{totals.test_dwellings:,}", size=7.25, weight="bold", align="right")
+    for column, _, _, right in BLOCKS:
+        label(fig, right, 146.7, f"{int(counts[column].sum()):,}", size=7.25, weight="bold", align="right")
+
 
 def build(output):
     au, counts, windows, areas, london, outlines = load_source()
-    marked = au.index[au.previously_read].tolist()
+    tested = counts.xs(False, level="previously_read")
+    apart = counts.xs(True, level="previously_read")
+    if (tuple(tested.sum()), tuple(apart.sum())) != ((310, 342058), (8, 30845)):
+        raise ValueError("The counts differ from those stated in the caption.")
     hidden = set(au.index[~au.reported])
     pool_colors = au.size_class.map(dict(zip(national.SIZE_CLASSES, POOL))).to_dict()
     share_colors = au.share_bin.map(dict(enumerate(SHARE))).where(au.reported, MISSING).to_dict()
@@ -206,18 +195,14 @@ def build(output):
                          "svg.hashsalt": STEM, "path.simplify": False}):
         fig = base.new_figure(HEIGHT)
         map_panel(fig, 3, "a", "Homes in the development pool", areas, london, outlines, pool_colors,
-                  set(), marked, POOL, POOL_LABELS)
+                     set(), POOL, POOL_LABELS)
         map_panel(fig, 83.2, "b", "Test homes later rated E–G (%)", areas, london, outlines, share_colors,
-                  hidden, [], SHARE, SHARE_LABELS)
-        fig.add_artist(Line2D([4.5 / WIDTH], [1 - 86.4 / HEIGHT], marker="o", markersize=3.65,
-                              markerfacecolor="none", markeredgecolor=INK, markeredgewidth=0.7,
-                              lw=0, transform=fig.transFigure))
-        label(fig, 7.5, 86.4, f"Previously studied ({len(marked)} authorities)", size=6.8)
+                     hidden, SHARE, SHARE_LABELS)
         rect(fig, 83.3, 85.3, 2.9, 2.1, fill=MISSING, edge="#626b71", lw=0.25, hatch="//////")
         label(fig, 87.6, 86.4, f"Fewer than 200 test homes ({len(hidden)} authorities)", size=6.8)
         rule(fig, 3, 156, 89.7)
         timeline(fig, windows)
         rule(fig, 3, 156, 113.0)
-        count_panel(fig, counts)
-        base.export(fig, output / STEM)
-    return output / f"{STEM}.pdf"
+        count_panel(fig, tested)
+        base.export(fig, output / "figure2")
+    return output / "figure2.pdf"

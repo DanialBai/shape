@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Another authority's model applied unchanged, by the way the donor is chosen: mean absolute error and coverage at 10\% capacity for homes later rated E--G, as point values. The donor with the lowest test error is chosen with the later ratings and is a bound.}
+  \label{tab:si-obs-donors}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \sbox0{\begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    & \multicolumn{2}{c}{CatBoost} & \multicolumn{2}{c}{Ridge} \\
+    Donor & MAE & Coverage (\%) & MAE & Coverage (\%) \\
+    \midrule
+    \multicolumn{5}{@{}l}{307 authorities} \\
+    Local model & 5.12 & 48.3 & 5.22 & 47.0 \\
+    Every other donor, mean & 5.48 & 42.1 & 5.50 & 42.3 \\
+    Donor with the lowest test error & 4.84 & 47.6 & 4.89 & 46.0 \\
+    Rule: nearest stock & 5.28 & 46.7 & 5.33 & 46.1 \\
+    Rule: largest of the region & 5.14 & 45.0 & 5.20 & 44.2 \\
+    Rule: largest overall & 5.23 & 43.8 & 5.34 & 44.4 \\
+    \addlinespace
+    \multicolumn{5}{@{}l}{Eight reported separately} \\
+    Local model & 4.90 & 51.9 & 4.99 & 47.3 \\
+    Every other donor, mean & 5.56 & 38.5 & 5.54 & 36.9 \\
+    Donor with the lowest test error & 4.81 & 46.2 & 4.84 & 43.5 \\
+    Rule: nearest stock & 5.30 & 42.9 & 5.34 & 37.6 \\
+    Rule: largest of the region & 5.09 & 46.4 & 5.15 & 42.2 \\
+    Rule: largest overall & 5.30 & 42.9 & 5.31 & 41.0 \\
+    \addlinespace
+    \multicolumn{5}{@{}l}{Three without a local model} \\
+    Every other donor, mean & 6.44 & 36.9 & 6.43 & 37.3 \\
+    Donor with the lowest test error & 5.45 & 42.9 & 5.59 & 42.9 \\
+    Rule: nearest stock & 5.83 & 46.4 & 6.12 & 42.9 \\
+    Rule: largest of the region & 5.89 & 32.1 & 5.85 & 42.9 \\
+    Rule: largest overall & 5.92 & 35.7 & 6.21 & 46.4 \\
+    \bottomrule
+  \end{tabular}}%
+  \ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\end{table}

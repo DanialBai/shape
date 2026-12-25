@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Algorithm against data: listed E--G homes and error of shared and local models of two families and of the earlier rating, over the 307 authorities with a local model. Differences are first minus second, with 95\% intervals.}
+  \label{tab:si-obs-algorithm}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \sbox0{\begin{tabular}{@{}llrrll@{}}
+    \toprule
+    & & \multicolumn{2}{c}{Coverage (\%)} & Listed E--G homes & MAE \\
+    Capacity & First $-$ second & First & Second & (95\% interval) & (95\% interval) \\
+    \midrule
+    5\% & shared Ridge $-$ local CatBoost & 32.0 & 30.7 & ${+}224$ (${+}134$ to ${+}319$) & $-0.094$ ($-0.104$ to $-0.085$) \\
+    10\% & shared Ridge $-$ local CatBoost & 49.6 & 48.3 & ${+}228$ (${+}127$ to ${+}345$) & $-0.094$ ($-0.104$ to $-0.085$) \\
+    20\% & shared Ridge $-$ local CatBoost & 70.0 & 68.9 & ${+}186$ (${+}102$ to ${+}289$) & $-0.094$ ($-0.104$ to $-0.085$) \\
+    5\% & shared Ridge $-$ earlier rating & 32.0 & 27.2 & ${+}815$ (${+}713$ to ${+}936$) & $-3.617$ ($-3.649$ to $-3.588$) \\
+    10\% & shared Ridge $-$ earlier rating & 49.6 & 45.0 & ${+}780$ (${+}670$ to ${+}930$) & $-3.617$ ($-3.649$ to $-3.588$) \\
+    20\% & shared Ridge $-$ earlier rating & 70.0 & 66.8 & ${+}532$ (${+}411$ to ${+}663$) & $-3.617$ ($-3.649$ to $-3.588$) \\
+    5\% & shared CatBoost $-$ shared Ridge & 34.9 & 32.0 & ${+}489$ (${+}366$ to ${+}524$) & $-0.194$ ($-0.200$ to $-0.187$) \\
+    10\% & shared CatBoost $-$ shared Ridge & 52.6 & 49.6 & ${+}501$ (${+}406$ to ${+}580$) & $-0.194$ ($-0.200$ to $-0.187$) \\
+    20\% & shared CatBoost $-$ shared Ridge & 72.2 & 70.0 & ${+}374$ (${+}276$ to ${+}445$) & $-0.194$ ($-0.200$ to $-0.187$) \\
+    5\% & shared Ridge $-$ local Ridge & 32.0 & 30.2 & ${+}300$ (${+}236$ to ${+}427$) & $-0.186$ ($-0.194$ to $-0.177$) \\
+    10\% & shared Ridge $-$ local Ridge & 49.6 & 47.0 & ${+}447$ (${+}364$ to ${+}564$) & $-0.186$ ($-0.194$ to $-0.177$) \\
+    20\% & shared Ridge $-$ local Ridge & 70.0 & 67.3 & ${+}459$ (${+}370$ to ${+}555$) & $-0.186$ ($-0.194$ to $-0.177$) \\
+    5\% & shared CatBoost $-$ local CatBoost & 34.9 & 30.7 & ${+}713$ (${+}580$ to ${+}758$) & $-0.288$ ($-0.297$ to $-0.279$) \\
+    10\% & shared CatBoost $-$ local CatBoost & 52.6 & 48.3 & ${+}729$ (${+}622$ to ${+}824$) & $-0.288$ ($-0.297$ to $-0.279$) \\
+    20\% & shared CatBoost $-$ local CatBoost & 72.2 & 68.9 & ${+}560$ (${+}459$ to ${+}652$) & $-0.288$ ($-0.297$ to $-0.279$) \\
+    \bottomrule
+  \end{tabular}}%
+  \ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\end{table}

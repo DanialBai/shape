@@ -2,21 +2,35 @@
 
 **Sharing Housing Assessments to Predict Efficiency**
 
-Data and code for *Cities model housing energy performance better together than alone or by housing type*. The study asks how a housing team should predict the next assessment and allocate a fixed number of reviews. It compares models fitted by housing type, across the local stock and across local authorities in England and Wales.
+Data and code for *Cities model housing energy performance better together than alone*.
 
-## Reproduce the main result
+A housing team can train a model on local records, borrow another authority’s model unchanged or use a shared model. We compare these options in England and Wales and test whether fitting separate models by housing type helps. The national study follows homes with an earlier assessment and a recorded reassessment in a later three-year window.
 
-From the repository root, run the following command with Python. It uses the standard library and the supplied aggregate data.
+## Reproduce the main results
+
+Run this command from the repository root. It uses the Python standard library and the public aggregate data.
 
 ```shell
 python scripts/reproduce_results.py
 ```
 
-The script checks the data checksums and sums the published authority counts on the same 307-authority set. With review places for 10% of homes, local models have a mean absolute error of 5.12 SAP points and cover 48.3% of the homes later assessed as E–G. The shared model gives 4.84 points and 52.6%. The script also prints the housing-type strategies, the earlier-assessment baseline, urban-authority coverage and list turnover.
+Each authority places 10% of its reassessed test homes on a simulated review list. Coverage is the share of homes later rated E–G (SAP below 55) that appear on that list. The comparison below uses CatBoost in the same 307 authorities, with 341,741 test homes. Error is measured in SAP points.
 
-## Reproduce the figures and run the tests
+| How the list was made | Mean absolute error | Coverage |
+|---|---:|---:|
+| Earlier rating carried forward | 8.65 | 45.0% |
+| Local model trained on the authority’s own records | 5.12 | 48.3% |
+| Borrowed model from the authority with the most similar housing stock | 5.28 | 46.7% |
+| Pooled model trained without the target authority’s records | 4.85 | 52.6% |
+| Shared model trained across all authorities | 4.84 | 52.6% |
 
-The study used Python 3.9.21. In an environment with Python 3.9, install the recorded dependencies and the local package.
+The registered national tests N1–N3 use different sets of authorities. N3 compares shared and local models in 181 authorities with 1,000–3,999 development homes. Coverage was 51.6% and 47.2%, respectively. The borrowed, pooled-without-own, regional and pool-size comparisons were added after the later ratings had been read. Their criteria S1–S3 were set before the additional models were fitted.
+
+The script verifies the data checksums, sums authority counts where available, checks the six comparisons against the published tables and reads the paired intervals. It also checks the random pool sizes, review capacity for equal coverage, urban results and list turnover. Recomputing the paired intervals from individual predictions requires the original study records.
+
+## Reproduce figures and run tests
+
+The study used Python 3.9.21. In a Python 3.9 environment, install the recorded dependencies and the local package.
 
 ```shell
 python -m pip install -r requirements.txt
@@ -25,17 +39,18 @@ python scripts/reproduce_figures.py --output results/figures
 python -m pytest
 ```
 
-The figure command renders Figures 2–7 and S1–S5 as PDF, SVG and PNG from the distributed tables. Figure 1 is the study-design diagram. The tests exercise the study code with synthetic fixtures.
+The figure command renders Figures 2–8 and S1–S9 as PDF, SVG and PNG. Figure 1 is the study-design diagram. Tests use synthetic fixtures and the distributed aggregate files.
 
 ## Find the data and methods
 
 | Material | Location |
 |---|---|
-| Nineteen Supplementary Data files, figure source tables, geographic data and the published table fragments | [Data guide](docs/data.md) |
-| National preparation, fitting, evaluation and subsequent analyses | [National study code](src/property_energy/national_validation) |
-| Two-authority pilot in Leeds and Brighton and Hove | [Pilot study code](src/property_energy/external_validation) |
-| Six-city training, decomposition, rule and evaluation | [Six-city study code](src/property_energy/modeling) |
-| Dated protocols, compute environment, raw-input requirements and CREATE worker versions | [Study replication notes](docs/replication.md) |
+| 23 Supplementary Data files, plotted values, geographic inputs and 61 manuscript table fragments | [Data guide](docs/data.md) |
+| National tests and the subsequent comparisons | [Analysis code](src/property_energy/national_validation) · [Additional aggregate tables](data/national/sharing) |
+| Two-authority pilot in Leeds and Brighton and Hove | [Pilot code](src/property_energy/external_validation) |
+| Six-city training, decomposition, rule and evaluation | [Six-city code](src/property_energy/modeling) |
+| Study protocols, analysis environments and input requirements | [Replication notes](docs/replication.md) · [Checksums](docs/provenance.json) |
+| Own, borrowed and shared models | [Protocol of 23 December 2026](docs/superpowers/specs/2026-12-23-paper4-national-own-borrowed-shared-registration.md) · [Execution record](docs/superpowers/specs/2026-12-23-paper4-national-supplement-execution.md) |
 
 ## Original records and attribution
 

@@ -1,0 +1,16 @@
+panel,group,row,mae,coverage_percent,test,per_100_listed,low,high,authorities,criterion
+a,Shared,Shared model,4.8363788970246215,52.59456264775414,,,,,,
+a,Shared,Without own records,4.849569304,52.59456265,,,,,,
+a,Shared,Regional model,4.881754127,51.97399527,,,,,,
+a,Own,Local model,5.123941564245192,48.28605200945626,,,,,,
+a,Own,Type weights,5.124232466505492,48.12056737588652,,,,,,
+a,Borrowed,Nearest stock,5.284931528,46.72576832,,,,,,
+a,Borrowed,Largest in region,5.137049521,45.00591017,,,,,,
+a,Borrowed,Largest overall,5.234666439,43.76477541,,,,,,
+a,No model,Earlier rating,8.647267960238894,45.023640661938536,,,,,,
+b,Registered tests,Local model − earlier rating,,,N1,1.621478718091825,1.2484211144728723,2.059160473518785,307.0,above zero
+b,Registered tests,Type weights − local model,,,N2,-0.1134935754529609,-0.3323740423979571,0.0810668396092578,158.0,within ±1
+b,Registered tests,"Shared − local model, 1,000–3,999 homes",,,N3,2.6408885232414643,2.130604689428219,3.2334430275606745,181.0,above zero
+b,"Comparisons added later, with criteria fixed before their models were fitted",Without own records − local model,,,S1,2.1414093940017036,1.8240901213171579,2.420541667890609,307.0,above zero
+b,"Comparisons added later, with criteria fixed before their models were fitted",Shared − without own records,,,S2,0.0,-0.1586229180742003,0.13218576506183358,307.0,within ±1
+b,"Comparisons added later, with criteria fixed before their models were fitted",Nearest stock − local model,,,S3,-0.7754898216960903,-1.098610580736128,-0.4522956261199072,307.0,below zero

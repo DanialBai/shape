@@ -1,0 +1,39 @@
+set,family,donor,authorities,homes,mae,listed_low,coverage
+307 authorities,catboost,own model,307,341741,5.123941564,8170,48.28605201
+307 authorities,catboost,"all donors, mean",307,341741,5.479371919,7130.149682,42.14036455
+307 authorities,catboost,best donor in hindsight,307,341741,4.840368264,8047,47.55910165
+307 authorities,catboost,donor rule: nearest,307,341741,5.284931528,7906,46.72576832
+307 authorities,catboost,donor rule: region,307,341741,5.137049521,7615,45.00591017
+307 authorities,catboost,donor rule: largest,307,341741,5.234666439,7405,43.76477541
+307 authorities,catboost,targets where some donor beats the own model,285,341741,,,
+307 authorities,ridge,own model,307,341741,5.215655719,7951,46.99172577
+307 authorities,ridge,"all donors, mean",307,341741,5.496437124,7149.461783,42.25450227
+307 authorities,ridge,best donor in hindsight,307,341741,4.894221682,7791,46.04609929
+307 authorities,ridge,donor rule: nearest,307,341741,5.330204902,7800,46.09929078
+307 authorities,ridge,donor rule: region,307,341741,5.204110959,7478,44.19621749
+307 authorities,ridge,donor rule: largest,307,341741,5.340557598,7506,44.36170213
+307 authorities,ridge,targets where some donor beats the own model,299,341741,,,
+eight reported separately,catboost,own model,8,30845,4.900257837,608,51.87713311
+eight reported separately,catboost,"all donors, mean",8,30845,5.557692482,451.4904459,38.52307559
+eight reported separately,catboost,best donor in hindsight,8,30845,4.810968286,541,46.16040956
+eight reported separately,catboost,donor rule: nearest,8,30845,5.302287151,503,42.91808874
+eight reported separately,catboost,donor rule: region,8,30845,5.090473862,544,46.41638225
+eight reported separately,catboost,donor rule: largest,8,30845,5.297898522,503,42.91808874
+eight reported separately,catboost,targets where some donor beats the own model,6,30845,,,
+eight reported separately,ridge,own model,8,30845,4.991249864,554,47.26962457
+eight reported separately,ridge,"all donors, mean",8,30845,5.537665362,432.1751592,36.87501359
+eight reported separately,ridge,best donor in hindsight,8,30845,4.842123427,510,43.51535836
+eight reported separately,ridge,donor rule: nearest,8,30845,5.338957077,441,37.62798635
+eight reported separately,ridge,donor rule: region,8,30845,5.14904289,494,42.15017065
+eight reported separately,ridge,donor rule: largest,8,30845,5.314153145,481,41.04095563
+eight reported separately,ridge,targets where some donor beats the own model,7,30845,,,
+three without a local model,catboost,"all donors, mean",3,317,6.44005068,10.33968254,36.92743764
+three without a local model,catboost,best donor in hindsight,3,317,5.447853979,12,42.85714286
+three without a local model,catboost,donor rule: nearest,3,317,5.827338643,13,46.42857143
+three without a local model,catboost,donor rule: region,3,317,5.886913047,9,32.14285714
+three without a local model,catboost,donor rule: largest,3,317,5.921951077,10,35.71428571
+three without a local model,ridge,"all donors, mean",3,317,6.427855033,10.45396825,37.33560091
+three without a local model,ridge,best donor in hindsight,3,317,5.592044662,12,42.85714286
+three without a local model,ridge,donor rule: nearest,3,317,6.119294609,12,42.85714286
+three without a local model,ridge,donor rule: region,3,317,5.8503259,12,42.85714286
+three without a local model,ridge,donor rule: largest,3,317,6.212130393,13,46.42857143

@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{The difference between the local and the shared model in each of the 307 authorities, split into specialisation and quantity, with the break-even pool and the exchange rate: quartiles over authorities of point values in SAP points. A break-even that no pool size reaches counts as larger than every size.}
+  \label{tab:si-obs-exchange}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \sbox0{\begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    & Lower quartile & Median & Upper quartile & Positive (\%) \\
+    \midrule
+    \multicolumn{5}{@{}l}{CatBoost} \\
+    Specialisation: local $-$ national sample of equal size & -0.198 & -0.052 & 0.109 & 42.0 \\
+    Quantity: national sample of equal size $-$ shared & 0.268 & 0.347 & 0.433 & 100.0 \\
+    Local $-$ shared & 0.168 & 0.298 & 0.454 & 91.2 \\
+    Break-even pool (homes) & 1,359 & 3,512 & 24,295 & 100.0 \\
+    Exchange rate: break-even pool / local fitting homes & 0.46 & 1.33 & 6.80 & 100.0 \\
+    \multicolumn{5}{@{}l}{Break-even: interpolated in 234 authorities, at most the smallest pool in 47, not reached in 26} \\
+    \addlinespace
+    \multicolumn{5}{@{}l}{Ridge} \\
+    Specialisation: local $-$ national sample of equal size & -0.155 & -0.026 & 0.109 & 45.9 \\
+    Quantity: national sample of equal size $-$ shared & 0.166 & 0.229 & 0.323 & 98.4 \\
+    Local $-$ shared & 0.069 & 0.208 & 0.367 & 83.7 \\
+    Break-even pool (homes) & 1,313 & 3,087 & 33,452 & 100.0 \\
+    Exchange rate: break-even pool / local fitting homes & 0.47 & 1.28 & 10.49 & 100.0 \\
+    \multicolumn{5}{@{}l}{Break-even: interpolated in 232 authorities, at most the smallest pool in 29, not reached in 46} \\
+    \bottomrule
+  \end{tabular}}%
+  \ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\end{table}

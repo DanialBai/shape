@@ -1,0 +1,2 @@
+family,local_fits,local_seconds_total,local_seconds_median,local_seconds_maximum,shared_seconds,shared_fit_rows,shared_validation_mae,shared_over_local_total
+catboost,315,10302.57998,26.74712359,249.3655685,3772.011753,1197747,4.998949804,0.3661230256

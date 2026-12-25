@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Shared against local CatBoost models by the number of low-rated homes an authority holds: in its development pool, the examples a local model learns from, and among its test homes. Columns as in Table~\ref{tab:si-obs-classes}.}
+  \label{tab:si-obs-rare-targets}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \sbox0{\begin{tabular}{@{}lrrrlrrl@{}}
+    \toprule
+    & & \multicolumn{3}{c}{MAE (SAP points)} & \multicolumn{3}{c}{Coverage (\%)} \\
+    Group & Auth. & Local & Shared & Difference (95\% interval) & Local & Shared & Difference (95\% interval) \\
+    \midrule
+    \multicolumn{8}{@{}l}{Development-pool homes rated below 55} \\
+    46--178 & 62 & 4.63 & 4.39 & $-0.242$ ($-0.267$ to $-0.218$) & 50.3 & 57.6 & ${+}7.2$ (${+}4.7$ to ${+}9.6$) \\
+    180--270 & 60 & 5.03 & 4.78 & $-0.255$ ($-0.280$ to $-0.232$) & 51.8 & 56.2 & ${+}4.4$ (${+}2.8$ to ${+}6.5$) \\
+    271--345 & 62 & 4.90 & 4.62 & $-0.273$ ($-0.294$ to $-0.253$) & 50.4 & 56.8 & ${+}6.5$ (${+}4.5$ to ${+}7.7$) \\
+    348--493 & 61 & 5.04 & 4.75 & $-0.292$ ($-0.315$ to $-0.271$) & 47.3 & 52.1 & ${+}4.8$ (${+}3.4$ to ${+}6.2$) \\
+    495--3,887 & 62 & 5.53 & 5.21 & $-0.323$ ($-0.343$ to $-0.304$) & 46.8 & 49.6 & ${+}2.8$ (${+}2.0$ to ${+}3.6$) \\
+    \addlinespace
+    \multicolumn{8}{@{}l}{Test homes later rated E--G} \\
+    under 20 & 36 & 4.56 & 4.30 & $-0.263$ ($-0.298$ to $-0.230$) & 52.2 & 58.2 & ${+}6.0$ (${+}2.3$ to ${+}10.2$) \\
+    20--39 & 99 & 4.83 & 4.55 & $-0.281$ ($-0.300$ to $-0.263$) & 50.6 & 56.9 & ${+}6.3$ (${+}4.8$ to ${+}7.9$) \\
+    40--59 & 83 & 5.01 & 4.75 & $-0.256$ ($-0.275$ to $-0.238$) & 50.0 & 55.7 & ${+}5.7$ (${+}4.0$ to ${+}6.8$) \\
+    60--99 & 62 & 5.21 & 4.91 & $-0.298$ ($-0.320$ to $-0.279$) & 45.5 & 48.7 & ${+}3.2$ (${+}2.2$ to ${+}4.4$) \\
+    100--199 & 22 & 5.62 & 5.24 & $-0.376$ ($-0.410$ to $-0.344$) & 48.2 & 51.3 & ${+}3.1$ (${+}1.8$ to ${+}4.2$) \\
+    200 or more & 5 & 6.24 & 6.00 & $-0.240$ ($-0.276$ to $-0.201$) & 47.2 & 49.7 & ${+}2.6$ (${+}1.2$ to ${+}3.7$) \\
+    \bottomrule
+  \end{tabular}}%
+  \ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\end{table}

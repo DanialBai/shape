@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Share of the 307 authorities in which a pooled model of the given size has a lower error than the authority's local model.}
+  \label{tab:si-obs-pool-share}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \sbox0{\begin{tabular}{@{}rrr@{}}
+    \toprule
+    Fitting homes & CatBoost (\%) & Ridge (\%) \\
+    \midrule
+    500 & 15.3 & 9.4 \\
+    1,000 & 17.9 & 20.2 \\
+    2,000 & 30.9 & 36.2 \\
+    4,000 & 52.4 & 52.4 \\
+    8,000 & 63.8 & 58.6 \\
+    16,000 & 69.4 & 70.0 \\
+    32,000 & 76.9 & 74.9 \\
+    64,000 & 83.4 & 78.2 \\
+    128,000 & 86.0 & 82.4 \\
+    256,000 & 88.6 & 82.7 \\
+    512,000 & 88.9 & 83.1 \\
+    1,197,747 (shared) & 91.2 & 83.7 \\
+    \bottomrule
+  \end{tabular}}%
+  \ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\end{table}

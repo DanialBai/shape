@@ -3,7 +3,8 @@
   "six_city_freeze_utc": "2026-11-16T06:11:42Z",
   "study_freeze_sha256": {
     "national": "c997f4ac26e0455e738e868be1797bacda279e0e2e2936bae33bd347db7687e1",
-    "six_city": "ae4ccb131617d7c000fdfaae32c5e081ac092441dd9e4645498119242b4aa1b4"
+    "six_city": "ae4ccb131617d7c000fdfaae32c5e081ac092441dd9e4645498119242b4aa1b4",
+    "supplement": "146e7165fcad568815f3e0d72ccb7deabd439ff1956f3357d284c30f1b3ed8e6"
   },
   "frozen_code_sha256": {
     "src/property_energy/national_validation/evaluation.py": "40abee02eceae59ddf93f5fa6e1e029a62b9c2eed86ce36736adeca3066c3cbe",
@@ -14,7 +15,11 @@
     "src/property_energy/modeling/paper4_dispatch.py": "cda5886fd59b0c44556112f93d2f02f185604acefbe35f045306cba4b1f73da9",
     "src/property_energy/modeling/paper4_learned.py": "96b1f0bc64d390fafe901b277739df4467403d8d216461a7d8b5187d280a151b",
     "src/property_energy/modeling/paper4_runner.py": "cff0d0240d3a83728ef433018be2b7815562af436c65b4f484fe98b5eb50eb7e",
-    "src/property_energy/modeling/paper4_training.py": "d426ab2ef1d825726f6f02ee39ae6938cde6f45bb48004423fa929a0e3e5bce2"
+    "src/property_energy/modeling/paper4_training.py": "d426ab2ef1d825726f6f02ee39ae6938cde6f45bb48004423fa929a0e3e5bce2",
+    "scripts/build_paper4_national_supplement.py": "0b44aea4d84c51eda5b2a996dfc9e24baf6b7fe8f1b96ee7075b3e9519e2de41",
+    "src/property_energy/national_validation/supplement_engine.py": "9489ba24861f2881200ff5ce02cb59d6a4119ab815f10d0ab4068f2b84fb66ff",
+    "src/property_energy/national_validation/supplement_part_a.py": "694b7a63b8ddf7436fdc8d3fa8344a8c2c04a197f642a50690e569331fba7e98",
+    "src/property_energy/national_validation/supplement_part_b.py": "869ed24cf0f1c86656f3fe590f4d17c6f858ea27f69295a4a1b5ed6668540454"
   },
   "original_study_document_sha256": {
     "2026-11-14-paper4-segment-pooling-registration.md": "ffd8745239ced1e6bbb7f3561c28a979afb67e1de2cea7a6476774ed608775cd",
@@ -23,7 +28,9 @@
     "2026-11-21-paper4-national-census-registration.md": "e79b62b475ebf1551c0036c7f54859b25761cbc2deeab7922571b9fe62111679",
     "2026-11-21-paper4-national-execution.md": "2da42776d5e4faeeed8aac6ac24c314d70c9354fd1641c1f82953f25a942f396",
     "2026-12-07-paper4-national-urban-rural.md": "cc4945a377479ea5bd366d45ef82599201be40ca46cb698c93234ac6ff8b7b6c",
-    "2026-12-10-paper4-review-list-turnover.md": "e1b410e71318e01bd8c38c1c515a9d5ade048b199e3ceef85897b94a8f656fba"
+    "2026-12-10-paper4-review-list-turnover.md": "e1b410e71318e01bd8c38c1c515a9d5ade048b199e3ceef85897b94a8f656fba",
+    "2026-12-23-paper4-national-own-borrowed-shared-registration.md": "9cc9cd125c1de63a5d28c220d7e5c1e0a59edbf446778a3322a0bfd19342e591",
+    "2026-12-23-paper4-national-supplement-execution.md": "d40410424593d930ab792cd8024ba3e8f182a80d46e6004104e92b2df71db2a4"
   },
   "create_six_city_original_sha256": {
     "src/property_energy/modeling/paper4_runner.py": "fc61028ce35d9880ee658eff06ad67e731624b6fdcfaa55b62b171bd6639c394",
@@ -34,5 +41,16 @@
     "src/property_energy/modeling/paper4_runner.py": "fc61028ce35d9880ee658eff06ad67e731624b6fdcfaa55b62b171bd6639c394",
     "src/property_energy/modeling/paper4_dispatch.py": "e686916cc2c5c126f49d4731b73594ec4340922ac4be92aaa7c2f694a5ae4246",
     "scripts/run_paper4_segment_pooling.py": "aa252902eb72d9711d6794d82ecdb7644b0cc498dd601c243db4872343dda7e5"
+  },
+  "public_supplement_document_sha256": {
+    "2026-12-23-paper4-national-own-borrowed-shared-registration.md": "ee7ce6f3f2e14cd92fa61d869328f96d200918b484384de8b9c4643141dd5f6f",
+    "2026-12-23-paper4-national-supplement-execution.md": "88971bdb980a931826cc8135a1cb7cf0aec47f288872034bb1cb0c44e98767bc"
+  },
+  "supplement_freeze_utc": "2026-12-25T11:21:11.284880+00:00",
+  "supplement_manifest_sha256": {
+    "tables/manifest.json": "c8d342f1b64642482a4187594255f2135ac0bda6685ca9b5fb58a88f492efb8d",
+    "part_a/manifest.json": "41b678d431298003669faaee06f2a36842e975b424b093c90929c540c74a9ba1",
+    "exports/manifest.json": "d0f113f442e20774a1c6502023ce1785f54d65384b293eae3a6cf5517a080bdb",
+    "results/manifest.json": "5ebbba07b8e9dd36b6d18b5703dc1ef607bddd7ff8cd9dd2a27432b91dab0fe9"
   }
 }

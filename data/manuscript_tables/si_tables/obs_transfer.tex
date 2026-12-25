@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Borrowed and local models for 307 target authorities, each paired with 314 donors (96,398 donor--target pairs per model family). Loss is the borrowed model's MAE minus the local model's MAE on the target's test homes. The overall mean loss and the least-squares fit weight each pair by the number of test homes in the target authority. Each pair counts equally in the percentage and the means by region.}
+  \label{tab:si-obs-transfer}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \sbox0{\begin{tabular}{@{}lrr@{}}
+    \toprule
+    & CatBoost & Ridge \\
+    \midrule
+    Pairs of a donor and a target & 96,398 & 96,398 \\
+    Mean loss against the local model (SAP points) & 0.355 & 0.281 \\
+    Pairs with a lower error than the local model (\%) & 25.1 & 27.8 \\
+    Rank correlation of the loss with the stock distance & 0.21 & 0.15 \\
+    Rank correlation with $\log_2$ of the ratio of the pools & -0.34 & -0.32 \\
+    Mean loss, donor in the same region & 0.203 & 0.176 \\
+    Mean loss, donor in another region & 0.310 & 0.245 \\
+    Fitted loss per unit of stock distance & 1.410 & 0.879 \\
+    Fitted loss per doubling of the donor's pool & -0.138 & -0.110 \\
+    Fitted loss, same region & -0.011 & -0.004 \\
+    Authorities with at least one more accurate donor & 285 & 299 \\
+    \bottomrule
+  \end{tabular}}%
+  \ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\end{table}

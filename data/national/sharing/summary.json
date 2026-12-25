@@ -1,0 +1,75 @@
+{
+  "draws": 1000,
+  "freeze_sha256": "146e7165fcad568815f3e0d72ccb7deabd439ff1956f3357d284c30f1b3ed8e6",
+  "reproduction": {
+    "catboost": {
+      "family": "catboost",
+      "stored_values_reproduced": 25
+    },
+    "ridge": {
+      "family": "ridge",
+      "stored_values_reproduced": 25
+    }
+  },
+  "statements": {
+    "S1": {
+      "authorities": 307,
+      "coverage_first": 52.59456264775414,
+      "coverage_second": 48.28605200945626,
+      "first": "catboost_pooled_without",
+      "found_difference": 729,
+      "found_first": 8899,
+      "found_hi": 824.025,
+      "found_lo": 620.975,
+      "found_second": 8170,
+      "mae_difference": -0.27437225986524894,
+      "mae_first": 4.849569304379943,
+      "mae_hi": -0.2652527323276977,
+      "mae_lo": -0.28433602592287893,
+      "mae_second": 5.123941564245192,
+      "places": 34043,
+      "second": "catboost_global",
+      "supported": true
+    },
+    "S2": {
+      "authorities": 307,
+      "coverage_first": 52.59456264775414,
+      "coverage_second": 52.59456264775414,
+      "first": "catboost_shared",
+      "found_difference": 0,
+      "found_first": 8899,
+      "found_hi": 45.0,
+      "found_lo": -54.0,
+      "found_second": 8899,
+      "mae_difference": -0.013190407355321732,
+      "mae_first": 4.8363788970246215,
+      "mae_hi": -0.010961660050004478,
+      "mae_lo": -0.015441304828272964,
+      "mae_second": 4.849569304379943,
+      "margin": 340.43,
+      "places": 34043,
+      "second": "catboost_pooled_without",
+      "supported": true
+    },
+    "S3": {
+      "authorities": 307,
+      "coverage_first": 46.725768321513,
+      "coverage_second": 48.28605200945626,
+      "first": "catboost_donor_nearest",
+      "found_difference": -264,
+      "found_first": 7906,
+      "found_hi": -153.97500000000002,
+      "found_lo": -374.0,
+      "found_second": 8170,
+      "mae_difference": 0.160989963527431,
+      "mae_first": 5.284931527772623,
+      "mae_hi": 0.17259073978449138,
+      "mae_lo": 0.14946036897542028,
+      "mae_second": 5.123941564245192,
+      "places": 34043,
+      "second": "catboost_global",
+      "supported": true
+    }
+  },
+  "status": "subsequent analyses, computed after the later ratings had been read; S1 to S3 follow criteria fixed before the models were fitted"
+}

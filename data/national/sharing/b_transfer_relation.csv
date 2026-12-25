@@ -1,0 +1,3 @@
+family,pairs,targets,mean_transfer_loss,share_of_pairs_with_a_gain_percent,spearman_stock_distance,spearman_log2_pool_ratio,mean_loss_same_region,mean_loss_other_regions,fit_intercept,fit_per_unit_stock_distance,fit_per_doubling_of_donor_pool,fit_same_region
+catboost,96398,307,0.3554303548,25.05653644,0.2050964235,-0.3350844505,0.2031766372,0.3103372166,-0.166185137,1.409666114,-0.1382586034,-0.01088359092
+ridge,96398,307,0.2807814043,27.84705077,0.1502343192,-0.3221659583,0.1763691762,0.2454654755,-0.0550370248,0.8787853348,-0.1104134409,-0.004211434867

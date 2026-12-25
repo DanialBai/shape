@@ -1,0 +1,56 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{CatBoost: every contrast of the added comparisons at 10\% capacity for homes later rated E--G. Differences are first minus second, with 95\% intervals from 1,000 paired resamples of building groups within authorities.}
+  \label{tab:si-obs-contrasts-catboost}
+  \footnotesize
+  \setlength{\tabcolsep}{2.8pt}
+  \sbox0{\begin{tabular}{@{}lrrlrrl@{}}
+    \toprule
+    & \multicolumn{2}{c}{Coverage (\%)} & Listed E--G homes & \multicolumn{2}{c}{MAE} & MAE \\
+    First $-$ second & First & Second & (95\% interval) & First & Second & (95\% interval) \\
+    \midrule
+    \multicolumn{7}{@{}l}{307 authorities: 341,741 test homes, 16,920 later E--G, 34,043 places} \\
+    Pooled without own records $-$ local & 52.6 & 48.3 & ${+}729$ (${+}621$ to ${+}824$) & 4.85 & 5.12 & $-0.274$ ($-0.284$ to $-0.265$) \\
+    Shared $-$ pooled without own records & 52.6 & 52.6 & $0$ ($-54$ to ${+}45$) & 4.84 & 4.85 & $-0.013$ ($-0.015$ to $-0.011$) \\
+    Nearest-stock donor $-$ local & 46.7 & 48.3 & $-264$ ($-374$ to $-154$) & 5.28 & 5.12 & ${+}0.161$ (${+}0.149$ to ${+}0.173$) \\
+    Largest donor of the region $-$ local & 45.0 & 48.3 & $-555$ ($-673$ to $-451$) & 5.14 & 5.12 & ${+}0.013$ (${+}0.001$ to ${+}0.025$) \\
+    Largest donor overall $-$ local & 43.8 & 48.3 & $-765$ ($-898$ to $-653$) & 5.23 & 5.12 & ${+}0.111$ (${+}0.098$ to ${+}0.122$) \\
+    Nearest-stock donor $-$ shared & 46.7 & 52.6 & $-993$ ($-1,090$ to $-882$) & 5.28 & 4.84 & ${+}0.449$ (${+}0.438$ to ${+}0.459$) \\
+    Largest donor of the region $-$ shared & 45.0 & 52.6 & $-1,284$ ($-1,391$ to $-1,184$) & 5.14 & 4.84 & ${+}0.301$ (${+}0.291$ to ${+}0.310$) \\
+    Largest donor overall $-$ shared & 43.8 & 52.6 & $-1,494$ ($-1,610$ to $-1,392$) & 5.23 & 4.84 & ${+}0.398$ (${+}0.388$ to ${+}0.409$) \\
+    Pooled without own records $-$ earlier rating & 52.6 & 45.0 & ${+}1,281$ (${+}1,169$ to ${+}1,419$) & 4.85 & 8.65 & $-3.798$ ($-3.829$ to $-3.768$) \\
+    Nearest-stock donor $-$ earlier rating & 46.7 & 45.0 & ${+}288$ (${+}158$ to ${+}440$) & 5.28 & 8.65 & $-3.362$ ($-3.394$ to $-3.330$) \\
+    Regional $-$ shared & 52.0 & 52.6 & $-105$ ($-189$ to $-41$) & 4.88 & 4.84 & ${+}0.045$ (${+}0.040$ to ${+}0.051$) \\
+    Regional $-$ local & 52.0 & 48.3 & ${+}624$ (${+}509$ to ${+}709$) & 4.88 & 5.12 & $-0.242$ ($-0.252$ to $-0.234$) \\
+    Regional $-$ pooled without own records & 52.0 & 52.6 & $-105$ ($-190$ to $-41$) & 4.88 & 4.85 & ${+}0.032$ (${+}0.026$ to ${+}0.038$) \\
+    Shared $-$ local & 52.6 & 48.3 & ${+}729$ (${+}622$ to ${+}824$) & 4.84 & 5.12 & $-0.288$ ($-0.297$ to $-0.279$) \\
+    \addlinespace
+    \multicolumn{7}{@{}l}{Eight reported separately: 30,845 test homes, 1,172 later E--G, 3,081 places} \\
+    Pooled without own records $-$ local & 49.2 & 51.9 & $-31$ ($-77$ to ${+}16$) & 4.87 & 4.90 & $-0.031$ ($-0.074$ to ${+}0.011$) \\
+    Shared $-$ pooled without own records & 49.1 & 49.2 & $-1$ ($-13$ to ${+}13$) & 4.84 & 4.87 & $-0.027$ ($-0.036$ to $-0.018$) \\
+    Nearest-stock donor $-$ local & 42.9 & 51.9 & $-105$ ($-163$ to $-56$) & 5.30 & 4.90 & ${+}0.402$ (${+}0.351$ to ${+}0.457$) \\
+    Largest donor of the region $-$ local & 46.4 & 51.9 & $-64$ ($-112$ to $-19$) & 5.09 & 4.90 & ${+}0.190$ (${+}0.144$ to ${+}0.239$) \\
+    Largest donor overall $-$ local & 42.9 & 51.9 & $-105$ ($-158$ to $-53$) & 5.30 & 4.90 & ${+}0.398$ (${+}0.351$ to ${+}0.445$) \\
+    Nearest-stock donor $-$ shared & 42.9 & 49.1 & $-73$ ($-105$ to $-46$) & 5.30 & 4.84 & ${+}0.460$ (${+}0.421$ to ${+}0.505$) \\
+    Largest donor of the region $-$ shared & 46.4 & 49.1 & $-32$ ($-62$ to $-7$) & 5.09 & 4.84 & ${+}0.248$ (${+}0.217$ to ${+}0.280$) \\
+    Largest donor overall $-$ shared & 42.9 & 49.1 & $-73$ ($-101$ to $-44$) & 5.30 & 4.84 & ${+}0.456$ (${+}0.427$ to ${+}0.489$) \\
+    Pooled without own records $-$ earlier rating & 49.2 & 42.7 & ${+}77$ (${+}47$ to ${+}118$) & 4.87 & 8.96 & $-4.093$ ($-4.221$ to $-3.974$) \\
+    Nearest-stock donor $-$ earlier rating & 42.9 & 42.7 & ${+}3$ ($-30$ to ${+}42$) & 5.30 & 8.96 & $-3.660$ ($-3.793$ to $-3.527$) \\
+    Regional $-$ shared & 50.9 & 49.1 & ${+}20$ ($-12$ to ${+}41$) & 4.90 & 4.84 & ${+}0.061$ (${+}0.038$ to ${+}0.085$) \\
+    Regional $-$ local & 50.9 & 51.9 & $-12$ ($-49$ to ${+}20$) & 4.90 & 4.90 & ${+}0.003$ ($-0.032$ to ${+}0.039$) \\
+    Regional $-$ pooled without own records & 50.9 & 49.2 & ${+}19$ ($-12$ to ${+}40$) & 4.90 & 4.87 & ${+}0.034$ (${+}0.008$ to ${+}0.062$) \\
+    Shared $-$ local & 49.1 & 51.9 & $-32$ ($-75$ to ${+}15$) & 4.84 & 4.90 & $-0.058$ ($-0.097$ to $-0.018$) \\
+    \addlinespace
+    \multicolumn{7}{@{}l}{Three without a local model: 317 test homes, 28 later E--G, 31 places} \\
+    Shared $-$ pooled without own records & 53.6 & 53.6 & $0$ ($-2$ to ${+}1$) & 5.65 & 5.70 & $-0.052$ ($-0.127$ to ${+}0.013$) \\
+    Nearest-stock donor $-$ shared & 46.4 & 53.6 & $-2$ ($-4$ to ${+}3$) & 5.83 & 5.65 & ${+}0.176$ ($-0.136$ to ${+}0.515$) \\
+    Largest donor of the region $-$ shared & 32.1 & 53.6 & $-6$ ($-11$ to $0$) & 5.89 & 5.65 & ${+}0.236$ ($-0.161$ to ${+}0.685$) \\
+    Largest donor overall $-$ shared & 35.7 & 53.6 & $-5$ ($-8$ to ${+}1$) & 5.92 & 5.65 & ${+}0.271$ ($-0.107$ to ${+}0.680$) \\
+    Pooled without own records $-$ earlier rating & 53.6 & 46.4 & ${+}2$ ($-3$ to ${+}5$) & 5.70 & 8.44 & $-2.738$ ($-3.633$ to $-1.829$) \\
+    Nearest-stock donor $-$ earlier rating & 46.4 & 46.4 & $0$ ($-4$ to ${+}4$) & 5.83 & 8.44 & $-2.614$ ($-3.590$ to $-1.604$) \\
+    Regional $-$ shared & 50.0 & 53.6 & $-1$ ($-3$ to ${+}2$) & 5.75 & 5.65 & ${+}0.100$ ($-0.063$ to ${+}0.270$) \\
+    Regional $-$ pooled without own records & 50.0 & 53.6 & $-1$ ($-3$ to ${+}2$) & 5.75 & 5.70 & ${+}0.048$ ($-0.106$ to ${+}0.206$) \\
+    \bottomrule
+  \end{tabular}}%
+  \ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\end{table}

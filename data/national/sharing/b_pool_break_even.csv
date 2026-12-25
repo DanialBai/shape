@@ -1,0 +1,5 @@
+set,family,measure,status,break_even_pool_homes,break_even_lo,break_even_hi,draws_above_the_national_pool,local_fitting_homes_total,local_fitting_homes_median
+307 authorities,catboost,MAE,interpolated,4826.92698,4419.651614,5213.375063,0,1100606,2841
+307 authorities,catboost,listed later E-G homes,interpolated,7043.012095,5101.364924,11014.99846,0,1100606,2841
+307 authorities,ridge,MAE,interpolated,4447.688043,3948.423669,5011.238515,0,1100606,2841
+307 authorities,ridge,listed later E-G homes,interpolated,3915.394757,3273.715975,5443.99513,0,1100606,2841

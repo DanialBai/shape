@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Pool size at which the pooled model equals the local models over the 307 authorities, by linear interpolation in the logarithm of the pool size between neighbouring sizes, with 95\% intervals. The local models were fitted to 1,100,606 homes in total, with a median of 2,841 per authority.}
+  \label{tab:si-obs-break-even}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \sbox0{\begin{tabular}{@{}llrl@{}}
+    \toprule
+    Family & Measure & Break-even pool (homes) & 95\% interval \\
+    \midrule
+    CatBoost & Mean absolute error & 4,827 & (4,420 to 5,213) \\
+    CatBoost & Listed E--G homes & 7,043 & (5,101 to 11,015) \\
+    Ridge & Mean absolute error & 4,448 & (3,948 to 5,011) \\
+    Ridge & Listed E--G homes & 3,915 & (3,274 to 5,444) \\
+    \bottomrule
+  \end{tabular}}%
+  \ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\end{table}

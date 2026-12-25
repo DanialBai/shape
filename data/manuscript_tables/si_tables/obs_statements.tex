@@ -1,0 +1,53 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{The three statements at every capacity and threshold, over the 307 authorities with a local model. S1 compares the pooled model without own records with the local model, S2 the shared model with the pooled model without own records and S3 the nearest-stock donor with the local model, first minus second. The last column applies the criterion of each statement: an interval above zero, within one home per 100 places, and below zero. The criteria were fixed for CatBoost at 10\% capacity and a later SAP below 55.}
+  \label{tab:si-obs-statements}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \sbox0{\begin{tabular}{@{}lllrrrll@{}}
+    \toprule
+    & Capacity & Later SAP & Places & First & Second & Difference (95\% interval) & Criterion met \\
+    \midrule
+    \multicolumn{8}{@{}l}{CatBoost} \\
+    S1 & 5\% & below 55 & 16,952 & 5,873 & 5,190 & ${+}683$ (${+}565$ to ${+}752$) & yes \\
+    S1 & 5\% & below 69 & 16,952 & 13,091 & 12,549 & ${+}542$ (${+}430$ to ${+}652$) & yes \\
+    S1 & 10\% & below 55 & 34,043 & 8,899 & 8,170 & ${+}729$ (${+}621$ to ${+}824$) & yes \\
+    S1 & 10\% & below 69 & 34,043 & 25,269 & 24,290 & ${+}979$ (${+}817$ to ${+}1,109$) & yes \\
+    S1 & 20\% & below 55 & 68,234 & 12,222 & 11,657 & ${+}565$ (${+}463$ to ${+}660$) & yes \\
+    S1 & 20\% & below 69 & 68,234 & 46,722 & 45,535 & ${+}1,187$ (${+}1,035$ to ${+}1,405$) & yes \\
+    S2 & 5\% & below 55 & 16,952 & 5,903 & 5,873 & ${+}30$ ($-34$ to ${+}57$) & yes \\
+    S2 & 5\% & below 69 & 16,952 & 13,120 & 13,091 & ${+}29$ ($-35$ to ${+}58$) & yes \\
+    S2 & 10\% & below 55 & 34,043 & 8,899 & 8,899 & $0$ ($-54$ to ${+}45$) & yes \\
+    S2 & 10\% & below 69 & 34,043 & 25,302 & 25,269 & ${+}33$ ($-40$ to ${+}95$) & yes \\
+    S2 & 20\% & below 55 & 68,234 & 12,217 & 12,222 & $-5$ ($-50$ to ${+}40$) & yes \\
+    S2 & 20\% & below 69 & 68,234 & 46,794 & 46,722 & ${+}72$ ($-24$ to ${+}141$) & yes \\
+    S3 & 5\% & below 55 & 16,952 & 5,048 & 5,190 & $-142$ ($-259$ to $-63$) & yes \\
+    S3 & 5\% & below 69 & 16,952 & 12,354 & 12,549 & $-195$ ($-324$ to $-76$) & yes \\
+    S3 & 10\% & below 55 & 34,043 & 7,906 & 8,170 & $-264$ ($-374$ to $-154$) & yes \\
+    S3 & 10\% & below 69 & 34,043 & 23,801 & 24,290 & $-489$ ($-602$ to $-288$) & yes \\
+    S3 & 20\% & below 55 & 68,234 & 11,389 & 11,657 & $-268$ ($-377$ to $-159$) & yes \\
+    S3 & 20\% & below 69 & 68,234 & 44,807 & 45,535 & $-728$ ($-945$ to $-533$) & yes \\
+    \addlinespace
+    \multicolumn{8}{@{}l}{Ridge} \\
+    S1 & 5\% & below 55 & 16,952 & 5,427 & 5,114 & ${+}313$ (${+}233$ to ${+}421$) & yes \\
+    S1 & 5\% & below 69 & 16,952 & 12,570 & 12,458 & ${+}112$ ($-3$ to ${+}211$) & no \\
+    S1 & 10\% & below 55 & 34,043 & 8,404 & 7,951 & ${+}453$ (${+}362$ to ${+}558$) & yes \\
+    S1 & 10\% & below 69 & 34,043 & 24,485 & 24,098 & ${+}387$ (${+}278$ to ${+}567$) & yes \\
+    S1 & 20\% & below 55 & 68,234 & 11,842 & 11,384 & ${+}458$ (${+}367$ to ${+}556$) & yes \\
+    S1 & 20\% & below 69 & 68,234 & 46,076 & 45,182 & ${+}894$ (${+}720$ to ${+}1,082$) & yes \\
+    S2 & 5\% & below 55 & 16,952 & 5,414 & 5,427 & $-13$ ($-18$ to ${+}28$) & yes \\
+    S2 & 5\% & below 69 & 16,952 & 12,566 & 12,570 & $-4$ ($-24$ to ${+}25$) & yes \\
+    S2 & 10\% & below 55 & 34,043 & 8,398 & 8,404 & $-6$ ($-20$ to ${+}29$) & yes \\
+    S2 & 10\% & below 69 & 34,043 & 24,480 & 24,485 & $-5$ ($-39$ to ${+}35$) & yes \\
+    S2 & 20\% & below 55 & 68,234 & 11,843 & 11,842 & ${+}1$ ($-22$ to ${+}28$) & yes \\
+    S2 & 20\% & below 69 & 68,234 & 46,058 & 46,076 & $-18$ ($-51$ to ${+}39$) & yes \\
+    S3 & 5\% & below 55 & 16,952 & 4,960 & 5,114 & $-154$ ($-247$ to $-55$) & yes \\
+    S3 & 5\% & below 69 & 16,952 & 12,272 & 12,458 & $-186$ ($-314$ to $-61$) & yes \\
+    S3 & 10\% & below 55 & 34,043 & 7,800 & 7,951 & $-151$ ($-237$ to $-27$) & yes \\
+    S3 & 10\% & below 69 & 34,043 & 23,784 & 24,098 & $-314$ ($-433$ to $-118$) & yes \\
+    S3 & 20\% & below 55 & 68,234 & 11,242 & 11,384 & $-142$ ($-265$ to $-57$) & yes \\
+    S3 & 20\% & below 69 & 68,234 & 44,474 & 45,182 & $-708$ ($-861$ to $-459$) & yes \\
+    \bottomrule
+  \end{tabular}}%
+  \ifdim\wd0>\linewidth\resizebox{\linewidth}{!}{\usebox0}\else\usebox0\fi
+\end{table}
