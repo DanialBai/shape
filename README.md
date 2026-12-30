@@ -2,9 +2,9 @@
 
 **Sharing Housing Assessments to Predict Efficiency**
 
-Data and code for *Cities model housing energy performance better together than alone*.
+Data and code for *Data pooling versus specialisation in AI models for housing energy assessment*.
 
-A housing team can train a model on local records, borrow another authority’s model unchanged or use a shared model. We compare these options in England and Wales and test whether fitting separate models by housing type helps. The national study follows homes with an earlier assessment and a recorded reassessment in a later three-year window.
+Should a housing team train one local model, fit separate models by housing type or use a shared national model? We compare these choices across England and Wales. We also test how well a model trained by one authority works in another. The national study follows homes with an earlier assessment and a recorded reassessment in a later three-year window.
 
 ## Reproduce the main results
 
@@ -20,9 +20,13 @@ Each authority places 10% of its reassessed test homes on a simulated review lis
 |---|---:|---:|
 | Earlier rating carried forward | 8.65 | 45.0% |
 | Local model trained on the authority’s own records | 5.12 | 48.3% |
+| Separate local models by housing type | 5.13 | 47.9% |
+| Local models with weights selected by housing type | 5.12 | 48.1% |
 | Borrowed model from the authority with the most similar housing stock | 5.28 | 46.7% |
 | Pooled model trained without the target authority’s records | 4.85 | 52.6% |
 | Shared model trained across all authorities | 4.84 | 52.6% |
+
+With 34,043 review places, the shared model identified 8,899 of the 16,920 homes later rated E–G. Local models identified 8,170. The difference was 729 homes (paired 95% interval 622 to 824). Matching the shared model’s coverage required 39,831 places with local models. See [Tables S17 and S21](docs/tables.md).
 
 The registered national tests N1–N3 use different sets of authorities. N3 compares shared and local models in 181 authorities with 1,000–3,999 development homes. Coverage was 51.6% and 47.2%, respectively. The borrowed, pooled-without-own, regional and pool-size comparisons were added after the later ratings had been read. Their criteria S1–S3 were set before the additional models were fitted.
 
@@ -45,7 +49,8 @@ The figure command renders Figures 2–8 and S1–S9 as PDF, SVG and PNG. Figure
 
 | Material | Location |
 |---|---|
-| 23 Supplementary Data files, plotted values, geographic inputs and 61 manuscript table fragments | [Data guide](docs/data.md) |
+| Aggregate study data, plotted values and geographic inputs | [Data guide](docs/data.md) |
+| Table 1 and Supplementary Tables S1–S55 | [Table index and LaTeX sources](docs/tables.md) |
 | National tests and the subsequent comparisons | [Analysis code](src/property_energy/national_validation) · [Additional aggregate tables](data/national/sharing) |
 | Two-authority pilot in Leeds and Brighton and Hove | [Pilot code](src/property_energy/external_validation) |
 | Six-city training, decomposition, rule and evaluation | [Six-city code](src/property_energy/modeling) |

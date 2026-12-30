@@ -41,6 +41,8 @@ The [provenance file](provenance.json) records the original freeze and manifest 
 
 The pilot uses separate extracts for Leeds and Brighton and Hove. Its preparation, fitting and evaluation entry points are `scripts/prepare_paper4_external.py`, `scripts/fit_paper4_external.py` and `scripts/evaluate_paper4_external.py`. [Pilot protocol](superpowers/specs/2026-11-19-paper4-two-authority-external-validation.md)
 
+The [table index](tables.md) follows the current manuscript. The dated protocols preserve the study design and the titles used at registration. The historical script `scripts/build_paper4_urban_decisions.py` also produced earlier analyses of predicted band membership and final fitting time. The current manuscript uses the pilot in Table S11 and ends the supplementary analyses with Table S55.
+
 The six-city analysis uses the historical authority extracts, building-grouped splits and the companion studies' development allocations and confirmation registries. Exact row-level reruns require those inputs. The allocation rules, identities of the six authorities, model arms, tuning grids, hypotheses and bootstrap are described in the dated protocol. [Six-city protocol](superpowers/specs/2026-11-14-paper4-segment-pooling-registration.md)
 
 ```shell

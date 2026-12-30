@@ -1,0 +1,39 @@
+\begin{tabular}{@{}lccc@{}}
+  \toprule
+  \multicolumn{4}{@{}l}{Registered tests} \\
+  \addlinespace
+  First strategy & Local model & Type weights & Shared model \\
+  Second strategy & Earlier rating & Local model & Local model \\
+  \midrule
+  Authorities & 307 & 158 & 181 \\
+  Listed homes & 34,043 & 24,671 & 12,155 \\
+  \addlinespace
+  MAE, first and second (SAP points) & 5.12 and 8.65 & 4.99 and 4.99 & 5.06 and 5.43 \\
+  Coverage, first and second (\%) & 48.3 and 45.0 & 48.9 and 49.2 & 51.6 and 47.2 \\
+  \addlinespace
+  Listed E--G homes, first and second & 8,170 and 7,618 & 5,532 and 5,560 & 3,714 and 3,393 \\
+  Difference (first $-$ second) & ${+}552$ & $-28$ & ${+}321$ \\
+  95\% interval & ${+}425$ to ${+}701$ & $-82$ to ${+}20$ & ${+}259$ to ${+}393$ \\
+  Difference per 100 listed homes & ${+}1.62$ & $-0.11$ & ${+}2.64$ \\
+  Criterion & interval above 0 & interval within $\pm$247 & interval above 0 \\
+  Result & met & met & met \\
+  \midrule
+  \multicolumn{4}{@{}l}{Comparisons added later} \\
+  \addlinespace
+  First strategy & Without own records & Shared model & Nearest-stock donor \\
+  Second strategy & Local model & Without own records & Local model \\
+  \midrule
+  Authorities & 307 & 307 & 307 \\
+  Listed homes & 34,043 & 34,043 & 34,043 \\
+  \addlinespace
+  MAE, first and second (SAP points) & 4.85 and 5.12 & 4.84 and 4.85 & 5.28 and 5.12 \\
+  Coverage, first and second (\%) & 52.6 and 48.3 & 52.6 and 52.6 & 46.7 and 48.3 \\
+  \addlinespace
+  Listed E--G homes, first and second & 8,899 and 8,170 & 8,899 and 8,899 & 7,906 and 8,170 \\
+  Difference (first $-$ second) & ${+}729$ & $0$ & $-264$ \\
+  95\% interval & ${+}621$ to ${+}824$ & $-54$ to ${+}45$ & $-374$ to $-154$ \\
+  Difference per 100 listed homes & ${+}2.14$ & $0.00$ & $-0.78$ \\
+  Criterion & interval above 0 & interval within $\pm$340 & interval below 0 \\
+  Result & met & met & met \\
+  \bottomrule
+\end{tabular}

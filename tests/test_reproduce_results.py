@@ -20,6 +20,8 @@ def test_released_comparisons(tmp_path):
     assert "51.6% vs 47.2%  difference +321" in registered
     assert "S1  Without own records vs local model (307 authorities)" in subsequent
     assert "52.6% vs 48.3%  difference +729 [+621, +824]" in subsequent
+    assert "Listed E-G homes: 8,899 vs 8,170 of 16,920  difference +729 [+622, +824]" in subsequent
+    assert "39,831 local vs 34,043 shared" in subsequent
     assert "52.6% vs 52.6%  difference +0 [-54, +45]" in subsequent
     assert "46.7% vs 48.3%  difference -264 [-374, -154]" in subsequent
     assert report.count("criterion met") == 6

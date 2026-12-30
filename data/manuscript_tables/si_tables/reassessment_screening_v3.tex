@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+  \centering
+  \small
+  \caption{Pilot of the national test with CatBoost models: homes later rated E--G listed when reviewing the lowest-scoring 5\%, 10\% or 20\% of each reassessment cohort. Leeds had 241, 483 and 966 places at the three capacities and 203 E--G homes. Brighton and Hove had 99, 199 and 398 places and 113 E--G homes. Precision and coverage are percentages at 10\% capacity. MAE is in SAP points over all eligible dwellings.}
+  \label{tab:si-reassessment}
+  \begin{tabular}{@{}llrrrrrr@{}}
+    \toprule
+    Authority & Method & 5\% & 10\% & 20\% & Precision & Coverage & MAE \\
+    \midrule
+    Leeds & Earlier rating & 44 & 74 & 113 & 15.3 & 36.5 & 9.50 \\
+     & Local model & 54 & 84 & 119 & 17.4 & 41.4 & 5.20 \\
+     & Type weights & 56 & 86 & 113 & 17.8 & 42.4 & 5.18 \\
+    \addlinespace
+    Brighton and Hove & Earlier rating & 34 & 55 & 79 & 27.6 & 48.7 & 8.64 \\
+     & Local model & 43 & 71 & 85 & 35.7 & 62.8 & 5.32 \\
+     & Type weights & 37 & 67 & 86 & 33.7 & 59.3 & 5.42 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

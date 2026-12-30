@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from property_energy.modeling import paper4_figures as plots
-from figures import figure2, figure_s1, figure_s3, figure_s4, figure_s6, shared
+from figures import figure2, figure_s1, figure_s3, figure_s4, figure_s5, shared
 
 
 def supplementary(output):
@@ -34,14 +34,14 @@ def supplementary(output):
     hypotheses = read("hypotheses")
     calls = {
         2: lambda: plots.figure2(frame(six, "confirmation_features"), frame(six, "confirmation_sets"), read("development_counts")),
-        5: lambda: plots.figure6(segments, h6, hypotheses),
-        7: lambda: plots.figure5(terms, frame(sup, "h5_cells"), hypotheses, target="EI"),
+        6: lambda: plots.figure5(terms, frame(sup, "h5_cells"), hypotheses, target="EI"),
+        7: lambda: plots.figure6(segments, h6, hypotheses),
         8: lambda: plots.figure6(segments, h6, hypotheses, target="EI"),
         9: lambda: plots.figure7(frame(six, "small_segment_loss_share"), frame(six, "x2_learned_segments"),
                               frame(six, "x3_city_pooling"), frame(six, "pooled_modelled"),
                               (six / "x2_development_table.md").read_text(encoding="utf-8")),
     }
-    custom = {1: figure_s1, 3: figure_s3, 4: figure_s4, 6: figure_s6}
+    custom = {1: figure_s1, 3: figure_s3, 4: figure_s4, 5: figure_s5}
     for i in range(1, 10):
         if i in custom:
             custom[i].build(output)

@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+  \centering
+  \caption{Mixed forecasts, a weight on the local forecast and the remainder on the shared forecast. For each set and family, the weight with the lowest error among eleven weights from 0 to 1. The weight is chosen on the test homes, so each row is a bound on what a local model adds to the shared one. Differences are against the shared model, with 95\% intervals.}
+  \label{tab:si-obs-mixed}
+  \small
+  \vspace{3pt}
+  \setlength{\tabcolsep}{6pt}
+  \begin{tabular}{@{}llrrll@{}}
+    \toprule
+    & & Weight & & MAE minus shared & Listed E--G homes \\
+    Authorities & Family & on local & MAE & (95\% interval) & (95\% interval) \\
+    \midrule
+    All 307 authorities & CatBoost & 0.1 & 4.833 & $-0.0030$ ($-0.0041$ to $-0.0020$) & ${+}12$ ($-11$ to ${+}56$) \\
+     & Ridge & 0.2 & 5.008 & $-0.0221$ ($-0.0242$ to $-0.0199$) & ${+}59$ (${+}2$ to ${+}100$) \\
+    \addlinespace[2pt]
+    1,000--3,999 & CatBoost & 0.1 & 5.058 & $-0.0010$ ($-0.0033$ to ${+}0.0011$) & ${+}13$ ($-13$ to ${+}30$) \\
+     & Ridge & 0.2 & 5.233 & $-0.0218$ ($-0.0266$ to $-0.0178$) & ${+}25$ ($-16$ to ${+}53$) \\
+    \addlinespace[2pt]
+    4,000--7,999 & CatBoost & 0.1 & 4.673 & $-0.0050$ ($-0.0065$ to $-0.0034$) & ${+}3$ ($-7$ to ${+}33$) \\
+     & Ridge & 0.3 & 4.838 & $-0.0274$ ($-0.0315$ to $-0.0231$) & ${+}21$ ($-9$ to ${+}56$) \\
+    \addlinespace[2pt]
+    8,000 or more & CatBoost & 0.1 & 4.761 & $-0.0029$ ($-0.0050$ to $-0.0008$) & $-4$ ($-15$ to ${+}19$) \\
+     & Ridge & 0.2 & 4.944 & $-0.0177$ ($-0.0209$ to $-0.0140$) & ${+}11$ ($-12$ to ${+}28$) \\
+    \addlinespace[2pt]
+    Eight authorities & CatBoost & 0.4 & 4.798 & $-0.0437$ ($-0.0607$ to $-0.0280$) & ${+}24$ ($-1$ to ${+}49$) \\
+    reported separately & Ridge & 0.6 & 4.944 & $-0.0841$ ($-0.1053$ to $-0.0619$) & ${+}17$ ($-6$ to ${+}32$) \\
+    \bottomrule
+  \end{tabular}
+\end{table}

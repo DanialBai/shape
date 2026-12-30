@@ -131,6 +131,17 @@ def sharing_results(supplement, matched, estimates, low, places, intervals):
             check(estimate.listed_low, row["found_" + key], name)
             check(estimate.mae, row["mae_" + key], name)
         check_contrast(row, first.listed_low, second.listed_low, low, places, intervals[name])
+    # The full shared model and the model excluding the target fold have different paired intervals.
+    full = contrasts["shared against own, registered arms"]
+    shared, local = estimates["catboost_shared"], estimates["catboost_global"]
+    gain = shared.listed_low - local.listed_low
+    for value, key in [(len(matched), "authorities"), (places, "places"), (low, "low_total"),
+                       (shared.listed_low, "found_first"), (local.listed_low, "found_second"),
+                       (gain, "found_difference"), (100 * gain / low, "coverage_difference")]:
+        check(value, full[key], key)
+    print(f"\nShared vs local models at {places:,} review places (Table S21)")
+    print(f"Listed E-G homes: {shared.listed_low:,} vs {local.listed_low:,} of {low:,}"
+          f"  difference {gain:+d} [{float(full['found_lo']):+.0f}, {float(full['found_hi']):+.0f}]")
     pairs = total(donors, "donors")
     gain = 100 * total(donors, "donors_with_lower_mae_than_local") / pairs
     relation = next(r for r in rows(SHARING / "b_transfer_relation.csv") if r["family"] == "catboost")
@@ -198,6 +209,9 @@ def equal_coverage(shared, places):
     increase = 100 * (int(target["places"]) - places) / places
     check(capacity, ref["capacity_percent"], "Local capacity")
     check(increase, ref["places_difference_percent"], "Additional review places")
+    check(places, ref["places_at_10"], "Shared review places")
+    check(int(target["places"]), ref["places"], "Local review places")
+    print(f"Review places for equal coverage (Table S17): {int(target['places']):,} local vs {places:,} shared")
     print(f"Local capacity matching shared coverage at 10%: {capacity:.1f}% ({increase:.0f}% more places)")
 
 
